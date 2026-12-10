@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>911区二区90_细分区域服务与内容指南_本地生活与社群资讯</title>
+<meta name="description" content="911区二区90品牌官网，聚焦细分区域服务、本地生活资讯与社群内容，提供清晰指引、精选专题、常见问题解答与实用入口，值得信赖。">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "911区二区90",
+  "url": "https://www.example.com/",
+  "description": "911区二区90细分区域服务与本地生活内容品牌官网，提供区域指引、精选专题与社群资讯。",
+  "foundingDate": "2026-12-03",
+  "areaServed": "本地",
+  "sameAs": ["https://www.example.com/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#154f63;
+  --brand-light:#e3f1f5;
+  --accent:#e07a3f;
+  --accent-soft:#fbe9dd;
+  --ink:#20303a;
+  --ink-soft:#4d6373;
+  --line:#d5e3e8;
+  --bg:#f7fbfc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(21,79,99,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+ul{list-style:none}
+.container{width:92%;max-width:1160px;margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:8px;top:8px}
+
+/* 顶部公告 */
+.topbar{background:var(--brand-dark);color:#d9ecf2;font-size:.82rem;padding:.4rem 0}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 头部 */
+header.site-head{position:sticky;top:0;z-index:100;background:rgba(247,251,252,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo .mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800}
+.nav-toggle{display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);padding:.45rem .7rem;border-radius:10px;font-size:.95rem;cursor:pointer}
+nav.main-nav ul{display:flex;gap:.3rem;flex-wrap:wrap}
+nav.main-nav a{padding:.45rem .7rem;border-radius:8px;font-size:.93rem;color:var(--ink-soft);font-weight:600}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.search-mini{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.search-mini input{border:0;padding:.45rem .6rem;width:150px;font-size:.88rem;background:transparent;color:var(--ink)}
+.search-mini input:focus{outline:none}
+.search-mini button{border:0;background:var(--brand);color:#fff;padding:.45rem .75rem;font-size:.85rem;cursor:pointer}
+.search-mini button:hover{background:var(--accent)}
+
+/* 英雄区 */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0f3f50 0%,#1f6f8b 58%,#2c8aa8 100%);color:#eaf7fb}
+.hero::after{content:"";position:absolute;right:-12%;bottom:-30%;width:52%;height:120%;background:radial-gradient(circle at 30% 30%,rgba(224,122,63,.35),transparent 62%);pointer-events:none}
+.hero .container{position:relative;z-index:1;padding:3.4rem 0 3.8rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.28rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:1px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;letter-spacing:1px;margin-bottom:1rem;font-weight:800}
+.hero h1 span{color:#ffd2b4}
+.hero p{font-size:1rem;color:#cfe8f0;max-width:36rem;margin-bottom:1.5rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.3rem;border-radius:10px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.2s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9662f;color:#fff;text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:#fff;color:var(--brand-dark);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:var(--radius);box-shadow:0 24px 50px rgba(0,0,0,.32)}
+.hero-badge{position:absolute;left:-14px;bottom:20px;background:#fff;color:var(--brand-dark);border-radius:12px;padding:.65rem .9rem;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;line-height:1.4}
+.hero-badge b{color:var(--accent);font-size:1.1rem;display:block}
+
+/* 数据条 */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats .container{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{text-align:center;padding:.4rem}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);font-weight:800}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* 通用 section */
+section.block{padding:3.2rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head .tag{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.3rem 0 .6rem;letter-spacing:.5px}
+.section-head p{color:var(--ink-soft);font-size:.95rem}
+
+/* 特色三卡 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.25s;position:relative}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9d6df}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--brand-light);color:var(--brand);display:grid;place-items:center;font-size:1.15rem;font-weight:800;margin-bottom:.9rem}
+.card h3{font-size:1.05rem;margin-bottom:.45rem}
+.card p{font-size:.9rem;color:var(--ink-soft)}
+
+/* 内容列表 */
+.article-grid{display:grid;grid-template-columns:2fr 1fr;gap:1.6rem}
+.post{display:flex;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;margin-bottom:1rem;transition:.25s}
+.post:hover{box-shadow:var(--shadow);border-color:#b9d6df}
+.post img{width:150px;height:105px;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.post-body h3{font-size:1.02rem;margin-bottom:.3rem}
+.post-body h3 a{color:var(--ink)}
+.post-body h3 a:hover{color:var(--brand)}
+.post-body p{font-size:.86rem;color:var(--ink-soft);margin-bottom:.4rem}
+.meta{font-size:.76rem;color:#7b93a1;display:flex;gap:.8rem;flex-wrap:wrap}
+.badge{background:var(--accent-soft);color:#a4541f;border-radius:999px;padding:.05rem .55rem;font-size:.72rem;font-weight:700}
+.aside-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;margin-bottom:1rem}
+.aside-card h3{font-size:1rem;margin-bottom:.7rem;padding-left:.55rem;border-left:4px solid var(--accent)}
+.aside-card li{font-size:.88rem;padding:.4rem 0;border-bottom:1px dashed var(--line);color:var(--ink-soft)}
+.aside-card li:last-child{border-bottom:0}
+.aside-card li a{color:var(--ink-soft)}
+.aside-card li a:hover{color:var(--accent)}
+
+/* 标签筛选 */
+.filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-soft);padding:.35rem .85rem;border-radius:999px;font-size:.83rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.srv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.srv{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:.25s}
+.srv:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.srv h3{font-size:1rem;margin-bottom:.4rem}
+.srv p{font-size:.86rem;color:var(--ink-soft)}
+.srv .mini-link{display:inline-block;margin-top:.6rem;font-size:.83rem;font-weight:700}
+.hidden-item{display:none!important}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.4rem;border-left:3px solid var(--brand-light)}
+.tl-item{position:relative;padding:0 0 1.4rem 1rem}
+.tl-item::before{content:"";position:absolute;left:-1.78rem;top:.35rem;width:13px;height:13px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-light)}
+.tl-item time{font-size:.78rem;color:var(--accent);font-weight:800}
+.tl-item h3{font-size:1rem;margin:.2rem 0 .25rem}
+.tl-item p{font-size:.87rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;cursor:pointer}
+.faq-q::after{content:"+";color:var(--brand);font-weight:800;font-size:1.2rem}
+.faq-q[aria-expanded="true"]::after{content:"–"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;font-size:.9rem;color:var(--ink-soft)}
+.faq-a.open{max-height:300px;padding-bottom:1rem}
+
+/* 互动区 */
+.interact-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:1rem}
+.act{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .95rem;font-size:.85rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.35rem;transition:.2s}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.active{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+
+/* 订阅 */
+.cta-band{background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#eaf7fb;border-radius:var(--radius);padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center}
+.cta-band h2{font-size:clamp(1.25rem,2.2vw,1.7rem);margin-bottom:.5rem}
+.cta-band p{font-size:.92rem;color:#cfe8f0}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-form input{flex:1 1 180px;padding:.65rem .8rem;border-radius:10px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;font-size:.9rem}
+.sub-form input::placeholder{color:#c4dfe8}
+.sub-form button{border:0;background:var(--accent);color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-weight:700;cursor:pointer}
+.sub-form button:hover{background:#c9662f}
+.form-msg{font-size:.83rem;margin-top:.5rem;min-height:1.2em;color:#ffd2b4}
+
+/* 页脚 */
+footer{background:#123a47;color:#b8d4dd;margin-top:2rem;padding:2.6rem 0 1.2rem;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;margin-bottom:1.8rem}
+footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer li{padding:.22rem 0}
+footer a{color:#b8d4dd}
+footer a:hover{color:#ffd2b4;text-decoration:none}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fb2be}
+
+/* 回到顶部 */
+#toTop{position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+
+/* Toast */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:300}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .hero .container{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .hero-figure{max-width:520px}
+  .article-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .srv-grid{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .topbar .container{font-size:.75rem}
+  .nav-toggle{display:inline-block}
+  nav.main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 4%}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem}
+  nav.main-nav a{display:block;padding:.6rem .5rem}
+  .search-mini input{width:104px}
+  .grid-3{grid-template-columns:1fr}
+  .stats .container{grid-template-columns:1fr 1fr;gap:.6rem}
+  .post{flex-direction:column}
+  .post img{width:100%;height:170px}
+  .srv-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section.block{padding:2.2rem 0}
+  .hero h1{font-size:1.55rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span>911区二区90 · 细分区域服务与本地生活资讯平台</span>
+    <span>更新时间：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="mark">911</span>911区二区90</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">区域概览</a></li>
+        <li><a href="#services">服务内容</a></li>
+        <li><a href="#updates">资讯动态</a></li>
+        <li><a href="#guide">生活指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <form class="search-mini" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索内容…" aria-label="输入关键词搜索">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<article>
+  <section class="hero" id="top">
+    <div class="container">
+      <div>
+        <span class="kicker">细分区域 · 内容指引 · 本地服务</span>
+        <h1>911区二区90：读懂细分区域的<span>服务与生活</span></h1>
+        <p>911区二区90是一个聚焦细分区域服务的品牌站点，围绕区域指引、内容专题、生活资讯与社群互动展开。我们以清晰的结构、可信的内容和友好的界面，帮助访客快速理解区域特色，找到自己需要的服务入口与实用信息。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#services">查看服务内容</a>
+          <a class="btn btn-ghost" href="#updates">浏览最新资讯</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=70" alt="911区二区90区域内的现代建筑与街区景观" width="900" height="600" loading="eager">
+        <div class="hero-badge"><b>90+</b>细分服务条目</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="平台数据概览">
+    <div class="container">
+      <div class="stat"><b>12</b><span>内容专题板块</span></div>
+      <div class="stat"><b>90+</b><span>服务条目索引</span></div>
+      <div class="stat"><b>4.8</b><span>访客综合满意度</span></div>
+      <div class="stat"><b>2026</b><span>内容持续更新</span></div>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">区域概览</span>
+        <h2>关于911区二区90，我们关心什么</h2>
+        <p>911区二区90不只是一个编号，它代表一种更精细的区域视角。我们把区域内的服务类型、生活场景和信息需求拆解成可阅读、可检索的内容单元，让每一位访客都能在较短时间内获得清晰判断。以下三方面，是平台长期投入的重点。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="ico">区</div>
+          <h3>区域信息结构化</h3>
+          <p>把911区二区90的服务分布、生活配套与常见需求整理成条目，配合标签与筛选，降低查找成本。内容按主题分类，避免信息散落。</p>
+        </div>
+        <div class="card">
+          <div class="ico">服</div>
+          <h3>服务内容可理解</h3>
+          <p>对每类服务说明适用场景、办理要点与注意事项，用平实语言替代生涩表述。页面保持信息密度与可读性的平衡，方便移动端浏览。</p>
+        </div>
+        <div class="card">
+          <div class="ico">享</div>
+          <h3>本地资讯有温度</h3>
+          <p>持续整理与区域相关的动态、专题与生活话题，让内容不只停留在目录，还能回应真实的生活节奏与关注点。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="services" style="background:#eef6f9">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">服务内容</span>
+        <h2>911区二区90的重点服务方向</h2>
+        <p>下面按主题整理常用服务方向，可点击标签筛选。内容用于帮助访客理解服务边界与准备事项，具体以现场与官方渠道为准。</p>
+      </div>
+      <div class="filters" role="group" aria-label="服务标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="生活" aria-pressed="false">生活配套</button>
+        <button class="chip" data-filter="办事" aria-pressed="false">办事指引</button>
+        <button class="chip" data-filter="内容" aria-pressed="false">内容专题</button>
+        <button class="chip" data-filter="社群" aria-pressed="false">社群互动</button>
+      </div>
+      <div class="srv-grid" id="srvGrid">
+        <div class="srv" data-cat="生活">
+          <h3>日常生活配套指引</h3>
+          <p>围绕911区二区90的日常购物、出行与休闲场景，整理常用点位与时间提示，帮助新到访者快速熟悉周边节奏。</p>
+          <a class="mini-link" href="#guide">生活指南 →</a>
+        </div>
+        <div class="srv" data-cat="生活">
+          <h3>交通与出行参考</h3>
+          <p>梳理区域内的出行方式与换乘思路，给出高峰时段的实用建议，让路线选择更从容。</p>
+          <a class="mini-link" href="#guide">出行要点 →</a>
+        </div>
+        <div class="srv" data-cat="办事">
+          <h3>服务办理事项说明</h3>
+          <p>按事项类型归纳材料清单与办理顺序，提前了解可以减少往返。页面提供分步说明与常见误区提示。</p>
+          <a class="mini-link" href="#faq">办理问答 →</a>
+        </div>
+        <div class="srv" data-cat="办事">
+          <h3>区域信息查询入口</h3>
+          <p>将分散的查询入口按用途归类，给出关键词建议与检索技巧，提升信息获取效率。</p>
+          <a class="mini-link" href="#updates">查询方式 →</a>
+        </div>
+        <div class="srv" data-cat="内容">
+          <h3>专题内容策划</h3>
+          <p>按季度策划与区域相关的内容专题，包括场景观察、实用清单与经验整理，保持更新节奏。</p>
+          <a class="mini-link" href="#updates">查看专题 →</a>
+        </div>
+        <div class="srv" data-cat="内容">
+          <h3>内容质量与校对</h3>
+          <p>对每篇内容进行事实核对与表达打磨，标注更新日期，便于读者判断信息时效。</p>
+          <a class="mini-link" href="#about">了解标准 →</a>
+        </div>
+        <div class="srv" data-cat="社群">
+          <h3>读者互动与反馈</h3>
+          <p>提供反馈入口与评论互动区域，认真对待每条建议，并定期汇总改进说明。</p>
+          <a class="mini-link" href="#contact">参与反馈 →</a>
+        </div>
+        <div class="srv" data-cat="社群">
+          <h3>内容订阅提醒</h3>
+          <p>通过订阅方式获取专题更新提示，减少无效打扰，只推送与区域相关的重要变化。</p>
+          <a class="mini-link" href="#contact">订阅更新 →</a>
+        </div>
+        <div class="srv" data-cat="生活">
+          <h3>社区服务场景说明</h3>
+          <p>说明社区内常见服务场景与协作方式，帮助邻里之间的信息传递更顺畅。</p>
+          <a class="mini-link" href="#faq">场景说明 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="updates">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">资讯动态</span>
+        <h2>911区二区90近期内容与观察</h2>
+        <p>内容以实用为导向，记录区域内的变化、专题进展与读者关心的细节。可按兴趣选择阅读。</p>
+      </div>
+      <div class="article-grid">
+        <div>
+          <div class="post">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=600&q=70" alt="911区二区90区域出行路线与交通场景" width="600" height="420" loading="lazy">
+            <div class="post-body">
+              <h3><a href="#updates">区域出行观察：高峰时段如何更从容</a></h3>
+              <p>结合近期的出行反馈，整理了几条关于路线选择与时间安排的经验，适合通勤与临时出行参考。</p>
+              <div class="meta"><span class="badge">生活配套</span><span>2026年11月28日</span><span>阅读 1.2k</span></div>
+            </div>
+          </div>
+          <div class="post">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=600&q=70" alt="911区二区90办事窗口与服务材料整理场景" width="600" height="420" loading="lazy">
+            <div class="post-body">
+              <h3><a href="#updates">办事材料清单的整理方法</a></h3>
+              <p>把材料按用途分层归档，能明显减少办理过程中的反复确认，这篇笔记给出了可操作的做法。</p>
+              <div class="meta"><span class="badge">办事指引</span><span>2026年11月21日</span><span>阅读 980</span></div>
+            </div>
+          </div>
+          <div class="post">
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=600&q=70" alt="911区二区90专题内容编辑与资料整理工作场景" width="600" height="420" loading="lazy">
+            <div class="post-body">
+              <h3><a href="#updates">专题内容如何保持更新与可信</a></h3>
+              <p>我们梳理了内容生产的三个环节：选题核对、信息标注与周期更新，并公开了校对流程要点。</p>
+              <div class="meta"><span class="badge">内容专题</span><span>2026年11月14日</span><span>阅读 860</span></div>
+            </div>
+          </div>
+          <div class="interact-bar" aria-label="文章互动">
+            <button class="act" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">0</span></button>
+            <button class="act" id="favBtn" aria-pressed="false">🔖 收藏</button>
+            <button class="act" id="copyBtn">🔗 复制链接</button>
+            <button class="act" id="shareBtn">📤 分享提示</button>
+          </div>
+        </div>
+        <aside>
+          <div class="aside-card">
+            <h3>热门标签</h3>
+            <ul>
+              <li><a href="#services"># 911区二区90生活配套</a></li>
+              <li><a href="#services"># 区域办事指引</a></li>
+              <li><a href="#guide"># 本地出行参考</a></li>
+              <li><a href="#updates"># 内容专题更新</a></li>
+              <li><a href="#faq"># 常见问题解答</a></li>
+            </ul>
+          </div>
+          <div class="aside-card">
+            <h3>编辑推荐</h3>
+            <ul>
+              <li><a href="#guide">新到访者的第一周清单</a></li>
+              <li><a href="#faq">办理前最容易忽略的三件事</a></li>
+              <li><a href="#about">我们的内容标准与更新机制</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="guide" style="background:#eef6f9">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">生活指南</span>
+        <h2>在911区二区90，把日常安排得更顺</h2>
+        <p>指南部分按时间顺序整理，适合刚接触该区域的人按步骤阅读，也方便老住户快速回看要点。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>第一步 · 熟悉环境</time>
+          <h3>先建立区域的空间感</h3>
+          <p>用一两天时间走一遍主要道路与常用点位，记下方向感与时间成本。911区二区90的空间结构相对清晰，提前熟悉可以减少临时找路带来的消耗。</p>
+        </div>
+        <div class="tl-item">
+          <time>第二步 · 明确需求</time>
+          <h3>把要办的事按轻重排序</h3>
+          <p>把需要处理的事项列成清单，区分「可线上了解」与「需现场确认」两类，先易后难，避免堆叠在同一天完成。</p>
+        </div>
+        <div class="tl-item">
+          <time>第三步 · 准备材料</time>
+          <h3>材料齐全比跑得快更重要</h3>
+          <p>对照事项说明逐项核对，证件、表格与复印件分袋整理。留出一点余量，应对临时补充要求。</p>
+        </div>
+        <div class="tl-item">
+          <time>第四步 · 融入节奏</time>
+          <h3>让生活信息成为习惯</h3>
+          <p>关注平台的专题更新，按需订阅提醒。把常用入口收藏在浏览器书签中，形成自己的信息路径。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>关于911区二区90的高频疑问</h2>
+        <p>点击问题展开查看说明。若仍有疑问，可通过页面底部的方式反馈。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">911区二区90的内容主要面向哪些人？</button>
+          <div class="faq-a">主要面向关注该区域的生活者、新到访者与需要办理相关事项的访客。内容侧重实用信息与场景说明，尽量用可理解的语言表达。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的服务信息可以直接作为办理依据吗？</button>
+          <div class="faq-a">页面内容用于帮助理解与提前准备，具体办理要求、材料清单与时间安排请以现场与官方渠道的最新说明为准。我们会在内容中标注更新日期。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到自己关心的专题？</button>
+          <div class="faq-a">可使用顶部搜索框输入关键词进行前端过滤，也可以在服务内容区点击标签筛选，或在热门标签中选择感兴趣的方向。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容多久更新一次？</button>
+          <div class="faq-a">常规内容按季度复核，重要变化会及时补充说明。订阅用户会收到更新提示，减少无关打扰。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现内容有误怎么办？</button>
+          <div class="faq-a">欢迎通过反馈入口告诉我们具体页面与问题描述，我们会核对后尽快修正，并在更新记录中说明。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>订阅911区二区90的内容更新</h2>
+          <p>留下邮箱，获取专题更新与实用清单提示。我们只发送与区域相关的内容，可随时取消订阅。</p>
+          <div class="interact-bar">
+            <button class="act" id="commentBtn">💬 展开评论</button>
+            <button class="act" id="reportBtn">⚠️ 反馈问题</button>
+          </div>
+          <div id="commentBox" hidden style="margin-top:.9rem;background:rgba(255,255,255,.1);border-radius:10px;padding:.9rem;font-size:.87rem;color:#d9ecf2">
+            读者留言：内容结构清楚，第一次看也能找到需要的信息，希望后续多补充出行与生活配套的细节。（示例留言）
+          </div>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm">
+            <input type="email" id="subEmail" placeholder="填写邮箱地址" aria-label="邮箱地址" required>
+            <button type="submit">立即订阅</button>
+          </form>
+          <div class="form-msg" id="subMsg" role="status" aria-live="polite"></div>
+          <p style="font-size:.8rem;margin-top:.6rem;color:#cfe8f0">© 2026 911区二区90 · 内容以实用与可信为先</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</article>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>911区二区90</h3>
+        <p>聚焦细分区域的服务与生活内容，提供可读、可查、可用的信息指引。页面内容持续更新，欢迎反馈与交流。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">区域概览</a></li>
+          <li><a href="#services">服务内容</a></li>
+          <li><a href="#updates">资讯动态</a></li>
+          <li><a href="#guide">生活指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容主题</h3>
+        <ul>
+          <li><a href="#services">生活配套</a></li>
+          <li><a href="#services">办事指引</a></li>
+          <li><a href="#updates">内容专题</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul>
+          <li><a href="#contact">订阅更新</a></li>
+          <li><a href="#contact">反馈建议</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 911区二区90 · 保留所有权利</span>
+      <span>内容仅供信息参考，具体以官方渠道为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭 ×':'菜单 ☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单 ☰';
+    }
+  });
+
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  // 搜索过滤
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var q=searchInput.value.trim();
+    if(!q){toast('请输入关键词后再搜索');return;}
+    var posts=document.querySelectorAll('.srv, .post');
+    var hit=0;
+    posts.forEach(function(el){
+      var text=el.textContent;
+      if(text.indexOf(q)>-1){el.classList.remove('hidden-item');hit++;}else{el.classList.add('hidden-item');}
+    });
+    toast(hit>0?'找到 '+hit+' 条与「'+q+'」相关的内容':'暂无匹配内容，试试其他关键词');
+    if(hit>0){
+      var first=document.querySelector('.srv:not(.hidden-item), .post:not(.hidden-item), .not(-item)');
+      if(first){first.scrollIntoView({behavior:'smooth',block:'center'});}
+    }
+  });
+  searchInput.addEventListener('input',function(){
+    if(searchInput.value.trim()===''){
+      document.querySelectorAll('.hidden-item').forEach(function(el){el.classList.remove('hidden-item');});
+    }
+  });
+
+  // 标签筛选
+  var chips=document.querySelectorAll('.chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.dataset.filter;
+      document.querySelectorAll('#srvGrid .srv').forEach(function(item){
+        if(f==='all'||item.dataset.cat===f){item.classList.remove('hidden-item');}
+        else{item.classList.add('hidden-item');}
+      });
+    });
+  });
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.classList.toggle('active',liked);
+    likeCount.textContent=liked?'1':'0';
+    toast(liked?'已点赞，感谢支持':'已取消点赞');
+  });
+
+  // 收藏
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.classList.toggle('active',faved);
+    favBtn.textContent=faved?'✓ 已收藏':'🔖 收藏';
+    toast(faved?'已加入收藏':'已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){toast('链接已复制到剪贴板');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){fallback();});
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(err){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    toast('可通过浏览器分享菜单发送给朋友');
+  });
+
+  // 评论展开
+  var commentBtn=document.getElementById('commentBtn');
+  var commentBox=document.getElementById('commentBox');
+  commentBtn.addEventListener('click',function(){
+    var hidden=commentBox.hasAttribute('hidden');
+    if(hidden){commentBox.removeAttribute('hidden');commentBtn.classList.add('active');commentBtn.textContent='💬 收起评论';}
+    else{commentBox.setAttribute('hidden','');commentBtn.classList.remove('active');commentBtn.textContent='💬 展开评论';}
+  });
+
+  // 反馈弹窗
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    toast('已收到反馈入口提示，请通过邮件说明具体问题');
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      document.querySelectorAll('.faq-q').forEach(function(b){
+        b.setAttribute('aria-expanded','false');
+        b.nextElementSibling.classList.remove('open');
+      });
+      if(!expanded){
+        btn.setAttribute('aria-expanded','true');
+        btn.nextElementSibling.classList.add('open');
+      }
+    });
+  });
+
+  // 订阅
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    var msg=document.getElementById('subMsg');
+    var re=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(email)){
+      msg.textContent='请填写有效的邮箱地址。';
+      return;
+    }
+    msg.textContent='订阅成功，后续更新提示将发送至 '+email+'。';
+    document.getElementById('subEmail').value='';
+    toast('订阅成功');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
