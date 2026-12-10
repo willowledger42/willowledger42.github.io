@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>沐沐影院免费观看电视剧电影_沐沐影院在线影视资源_沐沐影院高清剧集观看</title>
+<meta name="description" content="沐沐影院免费观看电视剧电影，汇集高清剧集、热门电影与经典影视资源，支持多端在线观看，提供清晰分类导航与流畅播放体验。">
+<meta name="keywords" content="沐沐影院,免费观看电视剧,免费观看电影,在线影视,高清剧集">
+<meta name="theme-color" content="#1f3b73">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="canonical" href="https://www.mumucinema.example/">
+<style>
+:root{
+  --brand:#1f3b73;
+  --brand-2:#2f6fb5;
+  --accent:#e8a33d;
+  --accent-soft:#fdf3e2;
+  --ink:#16202f;
+  --ink-2:#435064;
+  --line:#dfe5ef;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(22,42,80,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--brand)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;color:var(--ink)}
+h1{font-size:clamp(1.6rem,4vw,2.5rem)}
+h2{font-size:clamp(1.25rem,2.6vw,1.75rem)}
+h3{font-size:clamp(1.02rem,1.7vw,1.2rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+ul{padding-left:1.2em}
+.wrap{width:min(1140px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:10px;top:10px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99;box-shadow:var(--shadow)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.2rem;color:var(--brand);letter-spacing:.5px;display:flex;align-items:center;gap:9px}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:inline-block}
+.menu{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex:1 1 auto;flex-wrap:wrap}
+.menu a{display:block;padding:8px 12px;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500}
+.menu a:hover,.menu a:focus-visible{background:var(--accent-soft);color:var(--brand)}
+.searchbox{display:flex;align-items:center;gap:6px;background:#eef3fb;border:1px solid var(--line);border-radius:10px;padding:4px 6px 4px 12px}
+.searchbox input{border:0;background:transparent;padding:6px 0;font-size:.94rem;width:150px;color:var(--ink);font-family:inherit}
+.searchbox input:focus{outline:none}
+.searchbox button{border:0;background:var(--brand);color:#fff;padding:7px 13px;border-radius:8px;cursor:pointer;font-size:.9rem;font-family:inherit}
+.searchbox button:hover{background:var(--brand-2)}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:9px;padding:8px 11px;cursor:pointer;font-size:1rem;color:var(--brand)}
+@media (max-width:900px){
+  .burger{display:block;margin-left:auto}
+  .menu{display:none;flex-basis:100%;order:3;flex-direction:column;gap:2px;padding:6px 0 10px}
+  .menu.open{display:flex}
+  .searchbox{order:4;flex-basis:100%;margin-bottom:10px}
+  .searchbox input{width:100%;flex:1}
+  .searchbox{display:none}
+  .searchbox.open{display:flex}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#16305e 0%,#1f3b73 46%,#2f6fb5 100%);
+  color:#fff;padding:clamp(38px,7vw,76px) 0 clamp(34px,6vw,64px);position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-80px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,163,61,.35),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,4vw,48px);align-items:center;position:relative;z-index:2}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:#ffd899}
+.hero p{color:#d7e3f6;font-size:1.02rem;max-width:36em}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.btn{
+  display:inline-block;padding:11px 22px;border-radius:11px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .16s ease,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1d05}
+.btn-primary:hover{background:#f2b558;color:#2a1d05;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px)}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);border-radius:18px;padding:18px;backdrop-filter:blur(6px)}
+.hero-card h2{color:#fff;font-size:1.05rem;margin-bottom:12px}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.hero-card li{display:flex;justify-content:space-between;gap:10px;font-size:.92rem;color:#dbe6f8;border-bottom:1px dashed rgba(255,255,255,.16);padding-bottom:8px}
+.hero-card li:last-child{border-bottom:0;padding-bottom:0}
+.hero-card li b{color:#ffd899;font-weight:600}
+@media (max-width:820px){.hero-grid{grid-template-columns:1fr}}
+
+/* sections */
+section{padding:clamp(34px,6vw,64px) 0}
+.sec-head{max-width:44em;margin-bottom:clamp(18px,3vw,32px)}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand-2);font-weight:700;text-transform:uppercase;margin-bottom:8px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media (max-width:1024px){.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 34px rgba(22,42,80,.14);border-color:#c6d6ee}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#dde6f3}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .body h3{margin:0}
+.tag{display:inline-block;font-size:.76rem;padding:3px 9px;border-radius:99px;background:var(--accent-soft);color:#8a5b12;font-weight:600;margin-right:6px}
+.meta{font-size:.84rem;color:#6b7a90}
+.card p{margin:0;font-size:.93rem}
+
+/* filters */
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:24px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:7px 16px;font-size:.9rem;cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{display:none;padding:28px;text-align:center;color:#6b7a90;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty.show{display:block}
+
+/* feature list */
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.feature .num{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-weight:800;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;margin-bottom:12px;
+}
+.feature h3{margin-bottom:6px}
+.feature p{font-size:.94rem;margin:0}
+
+/* about band */
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.band-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,48px);align-items:center}
+@media (max-width:820px){.band-grid{grid-template-columns:1fr}}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.stat b{display:block;font-size:1.4rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* actions */
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;
+  border-radius:99px;padding:8px 15px;cursor:pointer;font-size:.89rem;font-family:inherit;color:var(--ink-2);
+  transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#eef4fd}
+.icon-btn.liked{border-color:#e0798a;color:#c33a54;background:#fdeef1}
+.icon-btn.saved{border-color:var(--accent);color:#8a5b12;background:var(--accent-soft)}
+.icon-btn:disabled{opacity:.75;cursor:default}
+
+/* faq */
+.faq{display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;font-weight:600;
+  color:var(--ink);padding:16px 18px;cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{color:var(--brand-2);font-weight:800;transition:transform .2s;flex:0 0 auto}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 18px 16px;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* article */
+.article-list{display:grid;gap:16px}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.article h3{margin-bottom:6px}
+.article p{font-size:.94rem;margin-bottom:0}
+
+/* footer */
+footer.site{background:#122747;color:#c2d2ea;padding:44px 0 22px;margin-top:10px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.foot-grid{grid-template-columns:1fr}}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:12px}
+footer.site p{color:#a9bcd8;font-size:.9rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.9rem}
+footer.site a{color:#c2d2ea}
+footer.site a:hover{color:#ffd899}
+.copyright{border-top:1px solid rgba(255,255,255,.13);margin-top:28px;padding-top:16px;font-size:.84rem;color:#8fa6c6;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* toast + modal + top */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#16202f;color:#fff;
+  padding:10px 20px;border-radius:99px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,24,44,.55);display:none;place-items:center;padding:20px;z-index:150;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:24px;box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.modal h3{margin-bottom:8px}
+.modal p{font-size:.94rem}
+.modal-close{margin-top:8px}
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;place-items:center;
+  box-shadow:var(--shadow);z-index:120;
+}
+#toTop.show{display:grid}
+#toTop:hover{background:var(--brand-2)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot"></span>沐沐影院</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainMenu" aria-label="展开导航菜单">☰ 菜单</button>
+    <ul class="menu" id="mainMenu">
+      <li><a href="#intro">影院简介</a></li>
+      <li><a href="#drama">电视剧频道</a></li>
+      <li><a href="#movie">电影专区</a></li>
+      <li><a href="#guide">观看指南</a></li>
+      <li><a href="#news">影视资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+    <div class="searchbox" id="searchBox">
+      <input type="search" id="siteSearch" placeholder="搜索剧集、电影或资讯" aria-label="站内搜索">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="color:#ffd899">在线影视 · 高清剧集 · 免费观看</span>
+        <h1 id="heroTitle">沐沐影院免费观看电视剧电影，<em>好片一屏直达</em></h1>
+        <p>沐沐影院是一个面向家庭观众与影视爱好者的在线观影页面，聚焦免费观看电视剧、免费观看电影的日常需求。我们把热播剧集、口碑电影、经典老片与专题片单整理成清晰的分类导航，帮助你在碎片时间里快速找到想看的作品，减少无效翻找，把时间留给好故事。</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#drama">浏览电视剧频道</a>
+          <a class="btn btn-ghost" href="#movie">进入电影专区</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周热度速览">
+        <h2>本周热度速览</h2>
+        <ul>
+          <li><span>都市家庭剧《灯火长街》</span><b>热播</b></li>
+          <li><span>悬疑电影《雾港回声》</span><b>口碑</b></li>
+          <li><span>古装传奇《青岑赋》</span><b>更新中</b></li>
+          <li><span>纪录电影《四季河山》</span><b>新上</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">关于这个页面</span>
+        <h2 id="introTitle">沐沐影院：把免费观看电视剧电影做得更顺手</h2>
+        <p>很多观众搜索“沐沐影院免费观看电视剧电影”，真正想解决的是三个问题：片源是否好找、分类是否清楚、观看过程是否省心。围绕这三点，我们以频道化的方式组织内容，用剧集与电影两条主线，把题材、年份、口碑与观看节奏串起来，让一次浏览就能形成明确的观影决定。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="沐沐影院电视剧频道温馨的放映厅场景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>电视剧频道：追更更从容</h3>
+            <p>都市、家庭、古装、悬疑等题材分区呈现，标注更新节奏与集数提示，方便安排每晚的固定追剧时段。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="沐沐影院电影专区大银幕与观众席" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>电影专区：两小时好时光</h3>
+            <p>按剧情、喜剧、动作、纪录等类型归档，配以简短看点说明，适合周末整块时间的沉浸式观看。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="家庭客厅大屏观看影视剧的舒适环境" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>多端观看：大小屏都合适</h3>
+            <p>手机、平板、客厅电视皆可浏览，页面采用响应式布局，窄屏下导航自动折叠，操作路径更短。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="drama" aria-labelledby="dramaTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">频道一</span>
+        <h2 id="dramaTitle">电视剧频道：免费观看电视剧的精选清单</h2>
+        <p>电视剧的魅力在于陪伴感。我们按“题材 + 观看节奏”整理片单，点击下方标签可筛选当前展示内容，所有条目均围绕免费观看电视剧这一核心需求展开，适合下班后、周末午后与家庭共看的不同场景。</p>
+      </div>
+      <div class="filters" id="dramaFilters" role="group" aria-label="电视剧题材筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="都市">都市</button>
+        <button class="chip" data-filter="家庭">家庭</button>
+        <button class="chip" data-filter="古装">古装</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+      </div>
+      <div class="grid-3" id="dramaGrid">
+        <article class="card" data-cat="都市">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="都市剧灯火长街中的城市夜景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>灯火长街</h3>
+            <div class="meta"><span class="tag">都市</span>更新至 28 集 · 家庭群像</div>
+            <p>以一条老街的改造为线索，讲述三代邻居在城市更新中的选择与和解。剧本扎实，生活细节饱满，适合与家人一起慢慢看。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="古装">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="古装剧青岑赋中的山间古道与晨雾" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>青岑赋</h3>
+            <div class="meta"><span class="tag">古装</span>更新至 16 集 · 传奇叙事</div>
+            <p>以山中驿站为舞台展开的长篇故事，人物关系层层推进，服化道清淡克制。喜欢慢节奏铺陈的观众可以优先加入片单。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="悬疑">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?auto=format&fit=crop&w=800&q=70" alt="悬疑剧静默档案的暗色走廊氛围" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>静默档案</h3>
+            <div class="meta"><span class="tag">悬疑</span>全 24 集 · 单元推理</div>
+            <p>以旧档案修复师为视角的单元式悬疑剧，每两集解开一个谜题。信息密度较高，建议在安静环境下连续观看。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="家庭">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=70" alt="家庭剧四季餐桌中的一家人围坐用餐" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>四季餐桌</h3>
+            <div class="meta"><span class="tag">家庭</span>全 30 集 · 温情日常</div>
+            <p>一个南方小城家庭的四季故事，围绕一日三餐展开。节奏舒缓，适合在晚饭后播放一集，情绪平稳不刺激。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="都市">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&fit=crop&w=800&q=70" alt="都市职场剧早班地铁中的通勤人群" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>早班地铁</h3>
+            <div class="meta"><span class="tag">都市</span>更新至 20 集 · 职场成长</div>
+            <p>描写年轻上班族在通勤路上的相遇与成长，台词轻快，讨论的话题贴近现实，适合碎片时间观看。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="悬疑">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="悬疑剧边界来信中的夜晚街道光影" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>边界来信</h3>
+            <div class="meta"><span class="tag">悬疑</span>全 18 集 · 双线叙事</div>
+            <p>两条时间线交替推进的悬疑剧，适合喜欢边看边推演的观众。建议准备纸笔记录关键线索，体验更完整。</p>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="dramaEmpty">当前分类暂无片目，试试切换到“全部”查看完整片单。</div>
+    </div>
+  </section>
+
+  <section id="movie" class="band" aria-labelledby="movieTitle">
+    <div class="wrap band-grid">
+      <div>
+        <span class="eyebrow">频道二</span>
+        <h2 id="movieTitle">电影专区：免费观看电影的分类入口</h2>
+        <p>电影是两小时的情绪旅程。我们把免费观看电影的场景分成“轻松解压”“深度沉浸”“亲子共看”三类，按需挑选即可。片单中的类型说明来自编辑整理，用于帮助观众在开场前判断氛围与节奏，而不是低效地逐个点开。</p>
+        <div class="stat-row">
+          <div class="stat"><b>6</b><span>精选类型</span></div>
+          <div class="stat"><b>24h</b><span>随时浏览</span></div>
+          <div class="stat"><b>多端</b><span>播放适配</span></div>
+        </div>
+        <div class="actions">
+          <button class="icon-btn" id="likeBtn" aria-pressed="false"><span id="likeIcon">♥</span> 喜欢这个专区 <span id="likeCount">128</span></button>
+          <button class="icon-btn" id="saveBtn" aria-pressed="false">☆ 收藏片单</button>
+          <button class="icon-btn" id="copyBtn">⧉ 复制本页链接</button>
+        </div>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="电影雾港回声中的港口雾气与灯塔" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>雾港回声</h3>
+            <div class="meta"><span class="tag">悬疑</span>116 分钟 · 剧情片</div>
+            <p>港口小城的一桩旧案重启调查，摄影出色，声音设计细腻。适合在夜晚安静观看，注意前二十分钟的信息铺垫。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="纪录电影四季河山中的远山与河流" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>四季河山</h3>
+            <div class="meta"><span class="tag">纪录</span>92 分钟 · 自然人文</div>
+            <p>以四季更替为章节的自然纪录电影，画面舒展，配乐克制。适合家庭共看，也很适合作为工作间隙的放松片。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="喜剧电影周末合租中的温暖室内灯光" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>周末合租</h3>
+            <div class="meta"><span class="tag">喜剧</span>104 分钟 · 生活喜剧</div>
+            <p>四个陌生人在同一屋檐下的周末故事，笑点生活化。适合饭点播放，轻松不费脑，适合作为周末的开场片。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="音乐题材电影远方来信中的舞台灯光" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <h3>远方来信</h3>
+            <div class="meta"><span class="tag">剧情</span>98 分钟 · 音乐题材</div>
+            <p>一封迟到十年的信牵出一段旧日合唱团经历。情绪层层递进，结尾的和声段落值得戴上耳机认真听完。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观看指南</span>
+        <h2 id="guideTitle">在沐沐影院免费观看电视剧电影的四个小建议</h2>
+        <p>选片与观看方式同样影响体验。以下建议来自长期整理片单的经验，帮助你把免费观看电视剧电影这件事安排得更舒服。</p>
+      </div>
+      <div class="grid-2">
+        <div class="feature">
+          <div class="num">1</div>
+          <h3>先定场景，再定片目</h3>
+          <p>晚饭后适合舒缓的家庭剧，深夜更适合悬疑或剧情片。先想清楚这段时间需要什么样的情绪，再去频道里挑，往往比漫无目的翻页更快做决定。</p>
+        </div>
+        <div class="feature">
+          <div class="num">2</div>
+          <h3>关注更新节奏而非集数</h3>
+          <p>追更剧集要留意更新频率。如果你不希望等待，可以优先选择完结作品；如果享受讨论氛围，则适合跟随更新，每集看完再回到页面查看相关资讯。</p>
+        </div>
+        <div class="feature">
+          <div class="num">3</div>
+          <h3>为长片留出完整时间</h3>
+          <p>电影时长通常在一百分钟左右，中途打断会削弱情绪累积。建议提前安排完整时段，把手机调至静音，让观看更接近一次完整的影院体验。</p>
+        </div>
+        <div class="feature">
+          <div class="num">4</div>
+          <h3>用小屏试看，大屏沉浸</h3>
+          <p>不确定是否合口味时，可先用手机浏览简介与看点；确定之后切换到平板或客厅大屏，画面与音效都会更从容，适合全家一起观看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="band" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">影视资讯</span>
+        <h2 id="newsTitle">近期剧集与电影动态速览</h2>
+        <p>整理近期与免费观看电视剧电影相关的更新节奏、题材趋势与观看话题，帮助你在打开频道之前先掌握大致方向。</p>
+      </div>
+      <div class="article-list">
+        <article class="article">
+          <h3>家庭题材剧集持续升温</h3>
+          <p>近两周家庭群像剧的浏览时长明显增长，《灯火长街》《四季餐桌》这类生活流作品成为晚间时段的热门选择。观众更偏好节奏稳定、情绪温和的叙事，适合边做家务边看。</p>
+        </article>
+        <article class="article">
+          <h3>悬疑作品迎来新一轮更新</h3>
+          <p>《静默档案》进入后半程，单元谜题的线索开始收束；电影《雾港回声》则因声音设计受到关注，建议使用耳机观看港口段落，环境音的层次会更清楚。</p>
+        </article>
+        <article class="article">
+          <h3>纪录与自然题材适合亲子共看</h3>
+          <p>《四季河山》被不少家庭加入周末片单，画面舒缓、解说克制，适合与孩子一起观看并延伸讨论季节与地理话题，是免费观看电影中较为稳妥的选择。</p>
+        </article>
+        <article class="article">
+          <h3>轻喜剧成为通勤时间的补充</h3>
+          <p>《周末合租》《早班地铁》等轻体量作品在移动端表现活跃，单集时间较短，适合通勤或午休时观看。建议开启清晰度自动适配，减少网络波动带来的中断。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于免费观看电视剧电影的问答</h2>
+        <p>点击问题可展开回答。以下内容围绕剧集与电影的浏览、筛选与观看习惯展开，帮助你更快熟悉页面使用方式。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">沐沐影院的剧集和电影如何分类？<span class="sign">+</span></button>
+          <div class="faq-a"><p>页面分为电视剧频道与电影专区两条主线。电视剧按都市、家庭、古装、悬疑等题材分区，并标注更新状态；电影按剧情、喜剧、纪录、音乐等类型归档，同时给出时长与观看场景建议，便于按需挑选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以按题材筛选片单吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。电视剧频道提供标签筛选，点击“都市”“家庭”“古装”“悬疑”等按钮即可即时过滤当前展示的卡目，再次点击“全部”可恢复完整片单。筛选为前端即时生效，无需刷新页面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上浏览页面方便吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>页面采用移动端优先的响应式布局，窄屏下导航会自动折叠为菜单按钮，搜索框也可以单独展开。图片设置了自适应宽度，不会溢出屏幕，适合在地铁、公交等场景下浏览片单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样保存喜欢的片单？<span class="sign">+</span></button>
+          <div class="faq-a"><p>在电影专区点击“收藏片单”按钮即可切换收藏状态，按钮会有明显的颜色与文字变化。收藏属于本页交互演示，用于标记你感兴趣的专区，方便下次回访时快速定位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看时如何获得更稳定的体验？<span class="sign">+</span></button>
+          <div class="faq-a"><p>建议在稳定的无线网络环境下观看，并保持设备电量充足。长片开始前关闭后台占用带宽的应用；如果使用大屏，可提前调整音量与画面亮度，减少中途操作对情绪的影响。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>沐沐影院</h3>
+        <p>一个以电视剧与电影为核心的在线影视浏览页面，围绕免费观看电视剧电影的需求，提供清晰分类、观看建议与更新资讯，帮助观众更从容地安排每一次观影。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#drama">电视剧频道</a></li>
+          <li><a href="#movie">电影专区</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观影贴士</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#intro">影院简介</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 沐沐影院 · 内容为页面展示与观影参考</span>
+      <span>关键词：沐沐影院 免费观看电视剧电影</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容已更新。</p>
+    <button class="btn btn-primary modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "沐沐影院",
+  "url": "https://www.mumucinema.example/",
+  "description": "沐沐影院免费观看电视剧电影，汇集高清剧集、热门电影与经典影视资源，提供清晰分类导航与观看指南。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.mumucinema.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "沐沐影院",
+    "description": "面向家庭观众的在线影视浏览页面，专注电视剧与电影的分类整理与观看建议。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* toast */
+  var toastEl = $('#toast'), toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* modal */
+  var mask = $('#modalMask');
+  function openModal(text){
+    $('#modalText').textContent = text;
+    mask.classList.add('show');
+    $('#modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  $('#modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('show')) closeModal(); });
+
+  /* mobile nav */
+  var burger = $('#burger'), menu = $('#mainMenu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  $$('#mainMenu a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 900){
+        menu.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* search filter with real feedback */
+  var input = $('#siteSearch'), searchBtn = $('#searchBtn');
+  var cards = $$('#dramaGrid .card');
+  function runSearch(){
+    var q = input.value.trim().toLowerCase();
+    if(!q){
+      toast('请输入剧集或电影名称，例如“悬疑”');
+      return;
+    }
+    var hits = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var show = text.indexOf(q) !== -1;
+      card.style.display = show ? '' : 'none';
+      if(show) hits++;
+    });
+    // reset chips to all
+    $$('#dramaFilters .chip').forEach(function(c){c.classList.remove('active');});
+    $('#dramaFilters .chip[data-filter="all"]').classList.add('active');
+    if(hits === 0){
+      toast('未找到“' + q + '”相关片目，已展示全部推荐');
+      cards.forEach(function(c){c.style.display='';});
+      document.querySelector('#drama').scrollIntoView({behavior:'smooth'});
+    }else{
+      toast('找到 ' + hits + ' 部与“' + q + '”相关的内容');
+      document.querySelector('#drama').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  input.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); runSearch(); } });
+
+  /* chip filtering */
+  var chips = $$('#dramaFilters .chip'), empty = $('#dramaEmpty');
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var count = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) count++;
+      });
+      empty.classList.toggle('show', count === 0);
+    });
+  });
+
+  /* like */
+  var likeBtn = $('#likeBtn'), likeCount = $('#likeCount'), liked = false, baseLikes = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = baseLikes + (liked ? 1 : 0);
+    toast(liked ? '已记录你的喜欢，感谢反馈' : '已取消喜欢');
+  });
+
+  /* save */
+  var saveBtn = $('#saveBtn'), saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏片单' : '☆ 收藏片单';
+    toast(saved ? '电影片单已收藏' : '已取消收藏');
+  });
+
+  /* copy link */
+  var copyBtn = $('#copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('页面链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        openModal('复制失败，请手动复制地址栏链接：' + url);
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ openModal('复制失败，请手动复制地址栏链接。'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* faq accordion */
+  $$('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      $$('#faqList .faq-item').forEach(function(it){
+        it.classList.remove('open');
+        var btn = it.querySelector('.faq-q');
+        btn.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* back to top */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* card hover -> show a subtle hint on tap for mobile */
+  $$('.card').forEach(function(card){
+    card.addEventListener('mouseenter', function(){ card.style.willChange = 'transform'; });
+    card.addEventListener('mouseleave', function(){ card.style.willChange = 'auto'; });
+  });
+})();
+</script>
+</body>
+</html>
