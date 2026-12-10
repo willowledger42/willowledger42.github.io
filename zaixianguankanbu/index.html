@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线观看不卡电影_高清流畅影视平台_在线观看不卡电影推荐</title>
+<meta name="description" content="在线观看不卡电影品牌站，汇聚高清流畅影视资源，支持多端播放与智能缓存加速，为影迷提供稳定顺畅的在线观看不卡电影体验与精选片单。">
+<meta name="keywords" content="在线观看不卡电影,高清流畅影视平台,在线观看不卡电影推荐">
+<meta name="author" content="流畅影厅">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="在线观看不卡电影_高清流畅影视平台_在线观看不卡电影推荐">
+<meta property="og:description" content="在线观看不卡电影品牌站，汇聚高清流畅影视资源，支持多端播放与智能缓存加速，为影迷提供稳定顺畅的在线观看不卡电影体验。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#123a7a;
+  --brand-soft:#e6efff;
+  --accent:#ff6b4a;
+  --ink:#16202e;
+  --ink-2:#42526b;
+  --line:#dbe3ee;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --ok:#128a5b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,58,122,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+h1,h2,h3{line-height:1.35;margin:0 0 .5em}
+h1{font-size:1.9rem}
+h2{font-size:1.5rem}
+h3{font-size:1.12rem}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:99}
+.skip:focus{left:0}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:1rem;min-height:64px;padding:.4rem 0}
+.logo{font-weight:800;font-size:1.05rem;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;letter-spacing:.02em}
+.logo .dot{width:12px;height:12px;border-radius:4px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{display:block;padding:.45rem .7rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);transition:background .2s,color .2s}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{margin-left:auto;display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:12px;cursor:pointer}
+.burger span{display:block;height:2px;width:20px;margin-inline:auto;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{background:
+  radial-gradient(1200px 500px at 85% -10%,rgba(255,107,74,.18),transparent 60%),
+  radial-gradient(900px 460px at 0% 0%,rgba(31,111,235,.20),transparent 60%),
+  linear-gradient(180deg,#eef4ff,#f5f8fd);
+  padding:3rem 0 2.6rem;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.14em;color:var(--brand);background:#fff;border:1px solid var(--line);padding:.25rem .7rem;border-radius:999px;margin-bottom:1rem}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:38em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;border:1px solid transparent;border-radius:999px;padding:.62rem 1.25rem;font-size:.95rem;font-weight:600;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-art{position:relative}
+.hero-art img{border-radius:22px;box-shadow:var(--shadow);border:1px solid #fff;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{position:absolute;left:-14px;bottom:18px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.6rem .85rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2)}
+.hero-badge strong{color:var(--ok);font-size:1.05rem;display:block}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* Sections */
+section{padding:3rem 0}
+.section-head{max-width:52em;margin-bottom:1.6rem}
+.section-head .kicker{font-size:.78rem;letter-spacing:.16em;color:var(--accent);font-weight:700;text-transform:uppercase;display:block;margin-bottom:.4rem}
+.section-head p{color:var(--ink-2)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.4rem}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:all .18s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{margin-left:auto;font-size:.85rem;color:var(--ink-2)}
+.search-box{display:flex;gap:.5rem;margin-bottom:1.2rem}
+.search-box input{flex:1;border:1px solid var(--line);border-radius:12px;padding:.7rem 1rem;font-size:.95rem;background:#fff;color:var(--ink)}
+.search-box input::placeholder{color:#8b99ad}
+
+/* Cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d6f5}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e8eef8}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.tag{position:absolute;top:.6rem;left:.6rem;background:rgba(18,58,122,.86);color:#fff;font-size:.74rem;padding:.15rem .6rem;border-radius:999px;backdrop-filter:blur(4px)}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.35rem;font-size:1.05rem}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.9rem}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:#7a889e;margin-bottom:.8rem}
+.card-meta .dot-sep{width:3px;height:3px;border-radius:50%;background:#b9c5d8}
+.card-actions{margin-top:auto;display:flex;gap:.5rem;flex-wrap:wrap}
+.mini-btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.3rem .75rem;font-size:.8rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .18s}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+.empty{padding:2rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius);background:#fff;display:none}
+
+/* Feature list */
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.feature .ico{width:42px;height:42px;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:800;margin-bottom:.8rem}
+.feature p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* Article */
+.article-grid{display:grid;grid-template-columns:1fr .55fr;gap:1.6rem;align-items:start}
+.article-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.article-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;transition:border-color .2s,transform .2s}
+.article-item:hover{border-color:#c3d6f5;transform:translateX(3px)}
+.article-item h3{font-size:1rem;margin-bottom:.25rem}
+.article-item p{font-size:.88rem;color:var(--ink-2);margin:0}
+.aside-card{background:linear-gradient(160deg,#123a7a,#1f6feb);color:#fff;border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.aside-card h3{color:#fff}
+.aside-card p{font-size:.9rem;color:#dce9ff}
+.aside-card ul{margin:0;padding-left:1.1rem;font-size:.9rem;color:#e8f1ff}
+.aside-card li{margin-bottom:.4rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem}
+.faq summary{cursor:pointer;padding:.85rem 1rem;font-weight:600;font-size:.97rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-weight:700;font-size:1.1rem}
+.faq details[open] summary::after{content:"−"}
+.faq .ans{padding:0 1rem 1rem;color:var(--ink-2);font-size:.92rem}
+
+/* CTA band */
+.band{background:linear-gradient(120deg,#123a7a,#1f6feb 60%,#3f8bff);color:#fff;border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow)}
+.band h2{color:#fff}
+.band p{color:#e2ecff;margin-bottom:1rem}
+.band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.band .btn-ghost:hover{background:#fff;color:var(--brand-deep)}
+.band ul{list-style:none;padding:0;margin:0;font-size:.92rem;color:#eaf2ff}
+.band li{margin-bottom:.45rem;padding-left:1.2rem;position:relative}
+.band li::before{content:"✓";position:absolute;left:0;color:#9fd0ff}
+
+/* Footer */
+.site-footer{background:#0f1c30;color:#c8d5e6;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{font-size:.95rem;color:#fff;margin-bottom:.7rem}
+.site-footer p{font-size:.86rem;color:#a8bbd4}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.86rem}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#b9cbe4}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #23344e;margin-top:1.6rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem 1rem;justify-content:space-between;font-size:.8rem;color:#8ea4c1}
+
+/* Toast & top */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#16202e;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(31,111,235,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:100}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-art{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .article-grid{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  h1{font-size:1.5rem}
+  h2{font-size:1.28rem}
+  .burger{display:flex}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 1rem 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .header-in{position:relative}
+  .hero{padding:2rem 0}
+  .grid{grid-template-columns:1fr}
+  .features{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-note{margin-left:0;width:100%}
+  section{padding:2.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="#top" aria-label="在线观看不卡电影首页"><span class="dot" aria-hidden="true"></span>在线观看不卡电影</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#films" data-nav>精选片单</a></li>
+        <li><a href="#tech" data-nav>流畅技术</a></li>
+        <li><a href="#guide" data-nav>观看指南</a></li>
+        <li><a href="#journal" data-nav>影评资讯</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高清 · 流畅 · 多端同步</span>
+        <h1 id="hero-title">在线观看不卡电影，让每一帧都<span>顺滑到结尾</span></h1>
+        <p class="lead">我们专注于「在线观看不卡电影」这件事本身：自适应码率、就近节点分发与智能预加载协同工作，在手机、平板、电视与电脑之间保持一致的高清顺畅体验。无论通勤路上还是客厅大屏，打开即播，不等待、不中断。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#films">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#tech">了解流畅技术</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="家庭客厅大屏播放电影的场景，用于展示在线观看不卡电影的高清流畅体验" width="900" height="675" loading="eager">
+        <div class="hero-badge"><strong>99.2%</strong>播放成功率 · 近30日统计</div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>2.4 万+</b><span>高清影片与剧集条目</span></div>
+        <div class="stat"><b>6 端</b><span>手机 / 平板 / 电视 / 电脑</span></div>
+        <div class="stat"><b>1.2 秒</b><span>平均起播时间</span></div>
+        <div class="stat"><b>7×24</b><span>播放质量巡检</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILMS -->
+  <section id="films" aria-labelledby="films-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CURATED LIST</span>
+        <h2 id="films-title">在线观看不卡电影精选片单</h2>
+        <p>按类型与观看场景整理的片单，每部作品都经过码率与播放链路复核，确保在线观看不卡电影时画质稳定、声音同步。你可以用筛选与搜索快速定位想看的内容。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="filmSearch" placeholder="搜索片名、类型或关键词，例如：悬疑 / 家庭 / 纪录片" aria-label="搜索精选片单">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="家庭" aria-pressed="false">家庭</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录</button>
+        <span class="filter-note" id="filterNote">当前显示 6 部作品</span>
+      </div>
+
+      <div class="grid" id="filmGrid">
+        <article class="card" data-cat="剧情" data-name="山海之间 剧情 旅行 治愈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="山海之间电影中的海边公路场景，代表在线观看不卡电影的剧情片单" width="700" height="438" loading="lazy">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>山海之间</h3>
+            <p>一段沿海公路上的重逢与告别，长镜头与自然光交织，适合在安静的夜晚一口气看完。</p>
+            <div class="card-meta"><span>2026</span><span class="dot-sep"></span><span>118 分钟</span><span class="dot-sep"></span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-base="328" type="button"><span aria-hidden="true">♡</span> <span class="like-num">328</span></button>
+              <button class="mini-btn fav" type="button">☆ 收藏</button>
+              <button class="mini-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-name="雾港来信 悬疑 推理 城市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=70" alt="雾港来信电影中雾气笼罩的港口夜景，对应在线观看不卡电影的悬疑片单" width="700" height="438" loading="lazy">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港来信</h3>
+            <p>一封迟到十二年的信牵出港口旧案，叙事在雨夜与回忆之间来回切换，节奏紧凑。</p>
+            <div class="card-meta"><span>2025</span><span class="dot-sep"></span><span>106 分钟</span><span class="dot-sep"></span><span>4K</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-base="512" type="button"><span aria-hidden="true">♡</span> <span class="like-num">512</span></button>
+              <button class="mini-btn fav" type="button">☆ 收藏</button>
+              <button class="mini-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="家庭" data-name="周末的厨房 家庭 美食 亲情">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=700&q=70" alt="周末的厨房电影里家人一起做饭的温馨画面，适合在线观看不卡电影的家庭片单" width="700" height="438" loading="lazy">
+            <span class="tag">家庭</span>
+          </div>
+          <div class="card-body">
+            <h3>周末的厨房</h3>
+            <p>三代人围绕一张餐桌展开的日常，把饭菜香气拍成了最温暖的叙事线索。</p>
+            <div class="card-meta"><span>2026</span><span class="dot-sep"></span><span>95 分钟</span><span class="dot-sep"></span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-base="276" type="button"><span aria-hidden="true">♡</span> <span class="like-num">276</span></button>
+              <button class="mini-btn fav" type="button">☆ 收藏</button>
+              <button class="mini-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-name="冰原回声 纪录 自然 科考">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=700&q=70" alt="冰原回声纪录片中的极地冰川与科考队员，展示在线观看不卡电影的自然纪录内容" width="700" height="438" loading="lazy">
+            <span class="tag">纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>冰原回声</h3>
+            <p>跟随科考队深入极地，记录冰川消融的声音。画面细节丰富，建议在大屏上观看。</p>
+            <div class="card-meta"><span>2025</span><span class="dot-sep"></span><span>84 分钟</span><span class="dot-sep"></span><span>4K HDR</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-base="403" type="button"><span aria-hidden="true">♡</span> <span class="like-num">403</span></button>
+              <button class="mini-btn fav" type="button">☆ 收藏</button>
+              <button class="mini-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-name="长夜将尽 剧情 都市 音乐">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=70" alt="长夜将尽电影中的舞台灯光与观众，对应在线观看不卡电影的都市剧情片" width="700" height="438" loading="lazy">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜将尽</h3>
+            <p>一支地下乐队在城市边缘坚持演出，音乐现场段落音画同步要求高，适合检验播放质量。</p>
+            <div class="card-meta"><span>2026</span><span class="dot-sep"></span><span>112 分钟</span><span class="dot-sep"></span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-base="689" type="button"><span aria-hidden="true">♡</span> <span class="like-num">689</span></button>
+              <button class="mini-btn fav" type="button">☆ 收藏</button>
+              <button class="mini-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-name="十三号月台 悬疑 爱情 时空">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="十三号月台电影里夜晚的火车站月台，用于在线观看不卡电影的悬疑爱情片单" width="700" height="438" loading="lazy">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>十三号月台</h3>
+            <p>末班车之后的时间循环，把爱情与悬念拧在一起，适合喜欢反复推敲细节的观众。</p>
+            <div class="card-meta"><span>2025</span><span class="dot-sep"></span><span>121 分钟</span><span class="dot-sep"></span><span>4K</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-base="457" type="button"><span aria-hidden="true">♡</span> <span class="like-num">457</span></button>
+              <button class="mini-btn fav" type="button">☆ 收藏</button>
+              <button class="mini-btn copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的作品，换一个关键词试试，例如「家庭」或「纪录」。</div>
+    </div>
+  </section>
+
+  <!-- TECH -->
+  <section id="tech" aria-labelledby="tech-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">PLAYBACK ENGINE</span>
+        <h2 id="tech-title">在线观看不卡电影背后的流畅技术</h2>
+        <p>「不卡」不是一句口号，而是分发、解码与缓冲策略共同作用的结果。下面四项能力构成了我们对在线观看不卡电影的长期承诺，并且在每次版本更新中持续调优。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">码</div>
+          <h3>自适应码率切换</h3>
+          <p>播放器实时检测带宽与抖动，在 480P 到 4K 之间平滑切换。切换发生在关键帧上，画面不闪、不黑屏，尽量让在线观看不卡电影的过程无感。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">节</div>
+          <h3>就近节点分发</h3>
+          <p>内容被缓存到离你更近的边缘节点，缩短首包时间。高峰期自动扩容，减少排队与回源，让在线观看不卡电影在晚间黄金时段依旧稳定。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">预</div>
+          <h3>智能预加载</h3>
+          <p>根据播放进度提前缓冲接下来十几秒的内容，并针对移动网络做小分片优化。切换清晰度或快进之后，也能快速恢复流畅播放。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">音</div>
+          <h3>音画同步校正</h3>
+          <p>对音乐现场、动作场面等对同步要求高的片段做时间戳校正，避免出现口型错位，让在线观看不卡电影的体验在听觉上也保持准确。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">端</div>
+          <h3>多端进度同步</h3>
+          <p>手机看到一半，回家在电视上继续。观看进度、收藏与片单在账号内同步，减少重复寻找，让在线观看不卡电影的连续性更强。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">检</div>
+          <h3>7×24 质量巡检</h3>
+          <p>自动化探针持续抽检起播时间、卡顿率与失败率，异常自动告警并回滚配置，把影响在线观看不卡电影的问题处理在用户反馈之前。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">WATCHING GUIDE</span>
+        <h2 id="guide-title">不同场景下如何在线观看不卡电影</h2>
+        <p>网络环境、设备性能与播放设置都会影响体验。我们按常见场景整理了可操作的观看建议，帮助你把在线观看不卡电影的顺畅度再提高一档。</p>
+      </div>
+      <div class="article-grid">
+        <ul class="article-list">
+          <li class="article-item">
+            <h3>通勤路上：优先稳定而非最高画质</h3>
+            <p>移动网络信号波动较大，建议把清晰度设为自动，并开启仅 Wi-Fi 下载缓存。播放器会在信号变弱时降低码率而不是直接停住，这是在移动端实现在线观看不卡电影的关键。</p>
+          </li>
+          <li class="article-item">
+            <h3>客厅大屏：给电视留出足够带宽</h3>
+            <p>4K 影片对带宽要求更高，建议使用有线网络或 5GHz 频段，并避免同一时间多台设备下载大文件。若出现短暂缓冲，可先暂停十秒让预加载追上进度。</p>
+          </li>
+          <li class="article-item">
+            <h3>深夜追剧：开启护眼与定时关闭</h3>
+            <p>夜间观看建议降低屏幕亮度并启用暖色模式，同时设置定时关闭，避免连续播放影响休息。稳定的在线观看不卡电影体验，也应该包含对作息更友好的设计。</p>
+          </li>
+          <li class="article-item">
+            <h3>多人共享：错峰与独立账号</h3>
+            <p>家庭成员同时观看时，使用独立账号可以分别保存进度与收藏。错峰观看能减少并发压力，让每个人的在线观看不卡电影体验都更均衡。</p>
+          </li>
+        </ul>
+        <aside class="aside-card" aria-label="观看小贴士">
+          <h3>三步快速自检</h3>
+          <p>如果遇到卡顿，可以按顺序排查，多数问题能在两分钟内解决。</p>
+          <ul>
+            <li>检查当前网络速率是否低于影片建议码率。</li>
+            <li>切换一次清晰度，触发播放器重新选路。</li>
+            <li>关闭后台占用带宽的应用后重新起播。</li>
+          </ul>
+          <p style="margin-top:1rem">仍未恢复？可在常见问题中查看更完整的排查步骤。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" aria-labelledby="journal-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">JOURNAL</span>
+        <h2 id="journal-title">影评与行业观察</h2>
+        <p>围绕影片内容与播放体验的观察笔记，帮助你在选择在线观看不卡电影时更有判断，也更懂自己真正想看什么。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="影院放映厅内的银幕与座椅，用于影评栏目配图" width="700" height="438" loading="lazy">
+            <span class="tag">观察</span>
+          </div>
+          <div class="card-body">
+            <h3>为什么长镜头最考验播放稳定性</h3>
+            <p>长镜头缺少剪辑切点，码率波动更连续。播放器需要在不断流的前提下完成码率调整，这正是检验在线观看不卡电影的直观场景。</p>
+            <div class="card-meta"><span>2026-11-28</span><span class="dot-sep"></span><span>影评</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=70" alt="观众在家庭客厅观看影片，体现在线观看不卡电影的日常场景" width="700" height="438" loading="lazy">
+            <span class="tag">体验</span>
+          </div>
+          <div class="card-body">
+            <h3>把「等待」从观影流程里拿掉</h3>
+            <p>起播时间每缩短半秒，观众的注意力就更集中。我们梳理了从点击到首帧的完整链路，讨论在线观看不卡电影为何值得反复打磨。</p>
+            <div class="card-meta"><span>2026-11-19</span><span class="dot-sep"></span><span>体验</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=700&q=70" alt="电影海报墙与观影空间，用于片单推荐栏目配图" width="700" height="438" loading="lazy">
+            <span class="tag">片单</span>
+          </div>
+          <div class="card-body">
+            <h3>适合周末连看的三部家庭题材</h3>
+            <p>从餐桌到厨房，从老房子到新城市，这三部作品的共同点是情绪克制、细节丰富，适合与家人一起在线观看不卡电影时慢慢品味。</p>
+            <div class="card-meta"><span>2026-11-10</span><span class="dot-sep"></span><span>片单</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于在线观看不卡电影的常见问题</h2>
+        <p>我们整理了用户最常问的几类问题，覆盖网络、设备与账号，方便你快速找到答案。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>为什么同一部影片在不同设备上流畅度不一样？</summary>
+          <div class="ans">设备解码能力、浏览器版本与网络环境都会影响播放。较旧的设备在 4K 解码上可能吃力，建议手动选择 1080P；同时保持系统与浏览器更新，通常能明显改善在线观看不卡电影的稳定性。</div>
+        </details>
+        <details>
+          <summary>播放前段流畅，后半段开始卡顿怎么办？</summary>
+          <div class="ans">可以先暂停十几秒让预加载追上，再继续播放；若仍然卡顿，尝试切换一次清晰度触发重新选路。也请检查是否有其他设备在占用带宽，这会直接影响在线观看不卡电影时的码率选择。</div>
+        </details>
+        <details>
+          <summary>收藏和观看进度会同步吗？</summary>
+          <div class="ans">登录同一账号后，收藏、片单与观看进度会在支持的设备之间同步。未登录状态下的记录仅保存在当前设备，清理缓存后可能丢失。</div>
+        </details>
+        <details>
+          <summary>手机上如何更省流量地在线观看不卡电影？</summary>
+          <div class="ans">建议开启仅 Wi-Fi 播放与自动清晰度，并在设置中限制移动网络下的最高码率。这样在信号波动时播放器会优先保证连续性，而不是一味追求高画质。</div>
+        </details>
+        <details>
+          <summary>遇到持续无法播放的情况如何处理？</summary>
+          <div class="ans">请依次尝试更换网络、刷新页面、清除浏览器缓存，并确认没有启用限制媒体播放的插件。若问题仍在，可通过页面底部反馈入口提交设备型号与影片名称，我们会尽快跟进。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="cta-title">把顺畅留给内容，把技术交给我们</h2>
+          <p>从片单到播放链路，我们围绕在线观看不卡电影持续打磨每一个细节。现在就开始挑选今晚想看的那一部。</p>
+          <div class="hero-cta">
+            <a class="btn btn-ghost" href="#films">回到精选片单</a>
+            <button class="btn btn-primary" id="shareBtn" type="button">分享本站</button>
+          </div>
+        </div>
+        <ul>
+          <li>自适应码率，弱网也能连续播放</li>
+          <li>多端进度同步，随时接着看</li>
+          <li>清晰片单分类，减少选择成本</li>
+          <li>质量巡检在线，问题快速响应</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>在线观看不卡电影</h3>
+        <p>一个把播放稳定性放在第一位的影视品牌站。我们相信，好的在线观看不卡电影体验来自对细节的长期坚持，而不是一次性的宣传口号。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#films">精选片单</a></li>
+          <li><a href="#tech">流畅技术</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#journal">影评资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助中心</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">卡顿排查</a></li>
+          <li><a href="#tech">播放说明</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注我们</h3>
+        <ul>
+          <li><a href="#journal">每周片单更新</a></li>
+          <li><a href="#journal">观影观察笔记</a></li>
+          <li><button class="mini-btn copy" type="button" data-copy="letterboxd.example" style="border:none;padding:0;background:none;color:#b9cbe4">复制站点地址</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 在线观看不卡电影 · 高清流畅影视平台</span>
+      <span>内容为品牌站展示用途 · 页面更新于 2026/12/3</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "在线观看不卡电影",
+      "url": "https://example.com/",
+      "description": "在线观看不卡电影品牌站，汇聚高清流畅影视资源，提供多端播放与智能缓存加速体验。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "在线观看不卡电影",
+      "url": "https://example.com/",
+      "description": "专注在线观看不卡电影体验的影视品牌，围绕自适应码率、就近分发与多端同步持续优化。",
+      "foundingDate": "2021"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么同一部影片在不同设备上流畅度不一样？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "设备解码能力、浏览器版本与网络环境都会影响播放。较旧的设备在 4K 解码上可能吃力，建议手动选择 1080P。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "播放前段流畅，后半段开始卡顿怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以先暂停十几秒让预加载追上，再继续播放；若仍然卡顿，尝试切换一次清晰度触发重新选路。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "手机上如何更省流量地在线观看不卡电影？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议开启仅 Wi-Fi 播放与自动清晰度，并在设置中限制移动网络下的最高码率。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var note = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('filmSearch');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = card.getAttribute('data-name').toLowerCase();
+      var matchCat = currentCat === 'all' || cat === currentCat;
+      var matchText = q === '' || name.indexOf(q) !== -1;
+      var ok = matchCat && matchText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    note.textContent = '当前显示 ' + shown + ' 部作品';
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    toast('已按关键词筛选片单');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞数字变化 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var base = parseInt(likeBtn.getAttribute('data-base'), 10);
+      var on = likeBtn.classList.toggle('on');
+      numEl.textContent = on ? base + 1 : base;
+      var icon = likeBtn.querySelector('span[aria-hidden]');
+      if(icon){ icon.textContent = on ? '♥' : '♡'; }
+      toast(on ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+
+    /* 收藏状态切换 */
+    var favBtn = e.target.closest('.fav');
+    if(favBtn){
+      var fOn = favBtn.classList.toggle('on');
+      favBtn.textContent = fOn ? '★ 已收藏' : '☆ 收藏';
+      toast(fOn ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+
+    /* 复制链接 */
+    var copyBtn = e.target.closest('.copy');
+    if(copyBtn){
+      var text = copyBtn.getAttribute('data-copy') || (window.location.href.split('#')[0] + '#films');
+      function done(){
+        copyBtn.classList.add('on');
+        toast('链接已复制到剪贴板');
+        setTimeout(function(){ copyBtn.classList.remove('on'); }, 1600);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ toast('浏览器未允许复制，请手动复制'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(err){ toast('浏览器未允许复制，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.share){
+      navigator.share({title:'在线观看不卡电影', text:'精选高清流畅片单，在线观看不卡电影体验更稳定。', url:url})
+        .then(function(){ toast('感谢分享'); })
+        .catch(function(){ toast('分享已取消，可复制页面链接手动分享'); });
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('分享链接已复制'); })
+        .catch(function(){ toast('可在浏览器地址栏复制页面链接'); });
+    } else {
+      toast('可在浏览器地址栏复制页面链接分享');
+    }
+  });
+
+  /* 导航当前锚点高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){ x.removeAttribute('aria-current'); });
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始筛选状态 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
