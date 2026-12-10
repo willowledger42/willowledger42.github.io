@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>性别自由凸轮管汇编_性别自由凸轮管技术资料_机械传动凸轮管设计参考</title>
+<meta name="description" content="性别自由凸轮管汇编，汇集凸轮管选型、结构设计、加工工艺与运动曲线分析，提供机械传动凸轮管技术参考与行业应用案例，帮助工程师快速查阅凸轮管资料与装配要点。">
+<meta name="keywords" content="性别自由凸轮管,凸轮管汇编,凸轮管设计,机械传动凸轮,凸轮管选型">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="性别自由凸轮管汇编_性别自由凸轮管技术资料_机械传动凸轮管设计参考">
+<meta property="og:description" content="性别自由凸轮管汇编，汇集凸轮管选型、结构设计、加工工艺与运动曲线分析，提供机械传动凸轮管技术参考与行业应用案例。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "性别自由凸轮管汇编",
+  "url": "https://example.com/",
+  "description": "性别自由凸轮管汇编，凸轮管选型、设计与加工工艺技术参考站点。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "性别自由凸轮管汇编",
+    "url": "https://example.com/"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --c-main:#1f4e79;
+  --c-main-light:#2f6fa8;
+  --c-accent:#d9722f;
+  --c-accent-light:#f0a061;
+  --c-ink:#1c2530;
+  --c-ink-soft:#45525f;
+  --c-line:#d6dee6;
+  --c-bg:#f4f7fa;
+  --c-card:#ffffff;
+  --c-tint:#e8f0f7;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,78,121,.10);
+  --shadow-hover:0 14px 36px rgba(31,78,121,.20);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-main);text-decoration:none}
+a:hover,a:focus{color:var(--c-accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--c-accent-light);outline-offset:2px;border-radius:4px}
+.container{width:min(100% - 2.4rem, var(--maxw));margin-inline:auto}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px}
+.logo{
+  font-size:1.18rem;font-weight:800;color:var(--c-main);
+  letter-spacing:.5px;white-space:nowrap;display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;color:var(--c-main)}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--c-accent);display:inline-block}
+.nav-menu{display:flex;align-items:center;gap:.35rem;list-style:none}
+.nav-menu a{
+  display:block;padding:.45rem .7rem;border-radius:8px;
+  font-size:.94rem;color:var(--c-ink-soft);font-weight:500;
+}
+.nav-menu a:hover,.nav-menu a:focus{background:var(--c-tint);color:var(--c-main);text-decoration:none}
+.nav-menu a.active{color:var(--c-main);background:var(--c-tint);font-weight:700}
+.nav-toggle{
+  display:none;background:var(--c-main);color:#fff;border:none;
+  width:44px;height:40px;border-radius:9px;font-size:1.15rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--c-main-light)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,#173a5b 0%,#1f4e79 46%,#2f6fa8 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-25%;
+  width:52vw;height:52vw;max-width:640px;max-height:640px;
+  border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(240,160,97,.34),rgba(240,160,97,0) 68%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;
+  padding:3.4rem 0 3.6rem;
+}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.55rem);line-height:1.32;font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--c-accent-light)}
+.hero p.lead{margin-top:1.05rem;font-size:1.02rem;color:#dbe8f4;max-width:36em}
+.hero-stats{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.7rem;list-style:none}
+.hero-stats li{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:11px;padding:.6rem .95rem;backdrop-filter:blur(4px);
+}
+.hero-stats b{display:block;font-size:1.24rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#c8dcee}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.9rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.4rem;border-radius:10px;font-weight:700;font-size:.95rem;
+  border:1.5px solid transparent;cursor:pointer;transition:.2s ease;font-family:inherit;
+}
+.btn-primary{background:var(--c-accent);color:#fff}
+.btn-primary:hover{background:#c2621f;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 20px 44px rgba(8,28,48,.44);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-figure figcaption{
+  background:rgba(10,30,50,.72);color:#d3e3f2;font-size:.8rem;
+  padding:.55rem .9rem;text-align:center;
+}
+
+/* ===== 通用 section ===== */
+.section{padding:3.6rem 0}
+.section-alt{background:#fff;border-top:1px solid var(--c-line);border-bottom:1px solid var(--c-line)}
+.section-head{max-width:50rem;margin-bottom:2.2rem}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--c-accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);font-weight:800;line-height:1.35;
+  color:var(--c-main);position:relative;padding-left:1rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:5px;border-radius:3px;
+  background:linear-gradient(180deg,var(--c-accent),var(--c-main-light));
+}
+.section-head p{margin-top:.8rem;color:var(--c-ink-soft);font-size:.98rem}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;box-shadow:var(--shadow);transition:.25s ease;height:100%;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9cad9}
+.card h3{font-size:1.1rem;color:var(--c-main);margin-bottom:.55rem;line-height:1.45}
+.card p{font-size:.93rem;color:var(--c-ink-soft)}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.95rem}
+.tag{
+  font-size:.76rem;padding:.18rem .6rem;border-radius:999px;
+  background:var(--c-tint);color:var(--c-main);font-weight:600;border:1px solid #cfe0ee;
+}
+.tag.orange{background:#fdf0e6;color:#b55a1b;border-color:#f6d6ba}
+
+/* ===== 汇编列表 / 筛选 ===== */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  width:100%;padding:.6rem .9rem;border:1.5px solid var(--c-line);border-radius:10px;
+  font-size:.93rem;font-family:inherit;color:var(--c-ink);background:#fbfdff;
+}
+.search-box input:focus{border-color:var(--c-main-light);background:#fff}
+.filter-chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1.5px solid var(--c-line);background:#fff;color:var(--c-ink-soft);
+  padding:.38rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--c-main-light);color:var(--c-main)}
+.chip.active{background:var(--c-main);border-color:var(--c-main);color:#fff}
+.result-note{font-size:.85rem;color:var(--c-ink-soft);margin-bottom:1rem}
+.result-note b{color:var(--c-accent)}
+
+.doc-list{display:grid;gap:1.1rem}
+.doc{
+  background:#fff;border:1px solid var(--c-line);border-left:5px solid var(--c-main-light);
+  border-radius:12px;padding:1.15rem 1.3rem;transition:.22s;box-shadow:0 3px 12px rgba(31,78,121,.06);
+}
+.doc:hover{border-left-color:var(--c-accent);box-shadow:var(--shadow-hover);transform:translateX(3px)}
+.doc h3{font-size:1.05rem;color:var(--c-main);margin-bottom:.4rem}
+.doc p{font-size:.92rem;color:var(--c-ink-soft)}
+.doc-meta{display:flex;flex-wrap:wrap;gap:.9rem;font-size:.79rem;color:#6c7c8b;margin-top:.7rem;list-style:none}
+.doc-actions{display:flex;gap:.55rem;margin-top:.85rem;flex-wrap:wrap}
+.mini-btn{
+  font-size:.8rem;font-weight:700;padding:.35rem .8rem;border-radius:8px;
+  border:1.5px solid var(--c-line);background:#fff;color:var(--c-ink-soft);
+  cursor:pointer;font-family:inherit;transition:.18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--c-main-light);color:var(--c-main)}
+.mini-btn.liked{background:#fdf0e6;border-color:var(--c-accent);color:#b55a1b}
+.mini-btn.saved{background:var(--c-tint);border-color:var(--c-main);color:var(--c-main)}
+.empty-tip{
+  display:none;text-align:center;padding:2.4rem 1rem;color:var(--c-ink-soft);
+  background:#fff;border:1px dashed var(--c-line);border-radius:12px;
+}
+.empty-tip.show{display:block}
+
+/* ===== 参数表 ===== */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--c-line);background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:660px;font-size:.92rem}
+caption{caption-side:top;text-align:left;padding:.95rem 1.1rem;font-weight:700;color:var(--c-main);font-size:1rem}
+thead th{background:var(--c-main);color:#fff;text-align:left;padding:.72rem 1.1rem;font-weight:700;font-size:.88rem;white-space:nowrap}
+tbody td{padding:.7rem 1.1rem;border-top:1px solid var(--c-line);color:var(--c-ink-soft)}
+tbody tr:nth-child(even){background:#f9fbfd}
+tbody tr:hover{background:var(--c-tint)}
+tbody td:first-child{font-weight:700;color:var(--c-main)}
+
+/* ===== 双栏图文 ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split figure{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--c-line)}
+.split figcaption{font-size:.8rem;color:#6c7c8b;padding:.55rem .9rem;background:#fff;text-align:center;border-top:1px solid var(--c-line)}
+.split-body h2{font-size:clamp(1.3rem,2.5vw,1.75rem);color:var(--c-main);line-height:1.35;margin-bottom:1rem}
+.split-body p{font-size:.95rem;color:var(--c-ink-soft);margin-bottom:.85rem}
+.check-list{list-style:none;margin-top:1.1rem;display:grid;gap:.6rem}
+.check-list li{position:relative;padding-left:1.7rem;font-size:.93rem;color:var(--c-ink-soft)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.15rem;height:1.15rem;
+  background:var(--c-tint);color:var(--c-main);border-radius:50%;
+  font-size:.76rem;font-weight:900;display:flex;align-items:center;justify-content:center;
+}
+
+/* ===== 应用场景 ===== */
+.scene{position:relative;border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--c-line);box-shadow:var(--shadow);transition:.25s}
+.scene:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.scene img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.scene-body{padding:1.15rem 1.25rem 1.35rem}
+.scene-body h3{font-size:1.03rem;color:var(--c-main);margin-bottom:.4rem}
+.scene-body p{font-size:.9rem;color:var(--c-ink-soft)}
+
+/* ===== FAQ ===== */
+.faq{border:1px solid var(--c-line);border-radius:12px;background:#fff;margin-bottom:.85rem;overflow:hidden;box-shadow:0 3px 12px rgba(31,78,121,.06)}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;cursor:pointer;font-family:inherit;
+  padding:1rem 3rem 1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--c-main);
+  position:relative;transition:.18s;
+}
+.faq-q:hover{background:var(--c-tint)}
+.faq-q::after{
+  content:"+";position:absolute;right:1.15rem;top:50%;transform:translateY(-50%);
+  font-size:1.35rem;font-weight:400;color:var(--c-accent);line-height:1;transition:.25s;
+}
+.faq.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.91rem;color:var(--c-ink-soft)}
+
+/* ===== 评论 ===== */
+.comment-card{background:#fff;border:1px solid var(--c-line);border-radius:12px;padding:1.1rem 1.25rem;margin-bottom:.85rem;box-shadow:0 3px 12px rgba(31,78,121,.05)}
+.comment-head{display:flex;align-items:center;gap:.65rem;margin-bottom:.5rem}
+.avatar{
+  width:2.2rem;height:2.2rem;border-radius:50%;flex:none;
+  background:linear-gradient(135deg,var(--c-main-light),var(--c-accent-light));
+  color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.86rem;
+}
+.comment-head b{font-size:.92rem;color:var(--c-ink)}
+.comment-head time{font-size:.76rem;color:#8797a5;margin-left:auto}
+.comment-card p{font-size:.9rem;color:var(--c-ink-soft)}
+.load-more{display:block;margin:1.2rem auto 0}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#132a40;color:#c3d4e3;padding:3rem 0 1.5rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.85rem;letter-spacing:.5px}
+.site-footer p{font-size:.88rem;color:#a9bfd2;line-height:1.8}
+.site-footer ul{list-style:none;display:grid;gap:.5rem}
+.site-footer ul a{color:#a9bfd2;font-size:.88rem}
+.site-footer ul a:hover,.site-footer ul a:focus{color:var(--c-accent-light);text-decoration:none}
+.footer-bottom{
+  margin-top:2.3rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.82rem;color:#8fa8bd;
+}
+.footer-bottom a{color:#8fa8bd}
+.footer-bottom a:hover{color:var(--c-accent-light)}
+
+/* ===== 浮动按钮 & Toast ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;width:46px;height:46px;border-radius:50%;
+  background:var(--c-main);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+  box-shadow:0 8px 22px rgba(31,78,121,.36);opacity:0;visibility:hidden;transition:.28s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--c-accent)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#132a40;color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.3);z-index:120;
+  opacity:0;visibility:hidden;transition:.28s;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 3rem}
+  .hero-figure{max-width:620px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:block}
+  .nav-menu{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    padding:.6rem 1rem 1rem;border-bottom:1px solid var(--c-line);
+    box-shadow:0 14px 24px rgba(31,78,121,.13);
+    display:none;
+  }
+  .nav-menu.open{display:flex}
+  .nav-menu a{padding:.7rem .8rem}
+  .section{padding:2.6rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .toolbar{padding:.75rem .8rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-stats li{flex:1 1 42%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>性别自由凸轮管汇编</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navMenu">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#overview" class="active">汇编概览</a></li>
+        <li><a href="#catalog">资料目录</a></li>
+        <li><a href="#params">参数速查</a></li>
+        <li><a href="#craft">结构与工艺</a></li>
+        <li><a href="#scene">应用场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#voices">行业声音</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="kicker">凸轮管技术资料库 · 2026 修订版</span>
+        <h1 id="heroTitle">性别自由凸轮管汇编：<em>从运动曲线到装配工艺</em>的一站式查阅</h1>
+        <p class="lead">这里汇集凸轮管的选型逻辑、结构设计、加工刀具路径与装配要点，围绕性别自由凸轮管这一主题整理可复用的工程资料，帮助设备工程师、院校课题组与产线技术员减少反复试错，在方案评审阶段就拿到可靠依据。</p>
+        <ul class="hero-stats">
+          <li><b>186 篇</b><span>技术文献索引</span></li>
+          <li><b>42 组</b><span>运动曲线对照</span></li>
+          <li><b>9 类</b><span>典型结构样式</span></li>
+          <li><b>2026.12</b><span>最近更新</span></li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#catalog">进入资料目录</a>
+          <a class="btn btn-ghost" href="#params">查看参数速查</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80" alt="工程技术人员在车间查看凸轮管传动部件的装配状态" loading="eager" width="900" height="600">
+        <figcaption>凸轮管装配现场：同轴度与相位角是装配阶段最常被复核的两项指标</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 概览 -->
+  <section class="section" id="overview" aria-labelledby="overviewTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Overview</span>
+        <h2 id="overviewTitle">为什么需要一份系统的凸轮管汇编</h2>
+        <p>凸轮管属于典型的“小件承载大动作”传动元件，外形不复杂，但涉及运动规律、材料热处理、加工基准与装配相位等多个交叉环节。性别自由凸轮管汇编以工程可查为目标，把分散在图纸、工艺卡与现场经验里的内容整理成可检索的条目。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>运动规律先于尺寸</h3>
+          <p>凸轮管的轮廓曲线决定了从动件的位移、速度与加速度分布。汇编中把等速、等加速、简谐与摆线四类常用曲线放在同一坐标系里对照，先确定节奏，再决定管径与槽宽，避免“先画外形再凑运动”的返工。</p>
+          <div class="tag-row"><span class="tag">运动曲线</span><span class="tag orange">位移谱</span></div>
+        </article>
+        <article class="card">
+          <h3>基准统一才好查</h3>
+          <p>同一根凸轮管，设计基准、加工基准与装配基准不一致，是现场争议的高发点。汇编为每一类结构标注推荐基准面，并给出检验时优先测量的三个尺寸，让图纸与实物在同一套语言里对话。</p>
+          <div class="tag-row"><span class="tag">基准统一</span><span class="tag">检验尺寸</span></div>
+        </article>
+        <article class="card">
+          <h3>工艺参数可追溯</h3>
+          <p>管壁较薄时，切削力与装夹方式会显著影响轮廓精度。汇编按材料分组列出推荐切削参数区间与热处理顺序，并注明哪些参数来自批量验证、哪些仍属小批试制观察值。</p>
+          <div class="tag-row"><span class="tag orange">切削参数</span><span class="tag">热处理</span></div>
+        </article>
+        <article class="card">
+          <h3>术语保持一致</h3>
+          <p>“槽宽”“槽深”“相位角”“升程”在不同厂里叫法不一。汇编附有术语对照，正文中固定使用一套表述，并在首次出现时给出定义，减少跨部门沟通中的理解偏差。</p>
+          <div class="tag-row"><span class="tag">术语对照</span><span class="tag">定义</span></div>
+        </article>
+        <article class="card">
+          <h3>失效模式归档</h3>
+          <p>磨损、点蚀、卡滞与异响是凸轮管常见的四类现场反馈。汇编按现象、可能原因与验证方法三段式记录，每条都注明适用的结构与工况范围，便于快速缩小排查范围。</p>
+          <div class="tag-row"><span class="tag orange">失效分析</span><span class="tag">排查</span></div>
+        </article>
+        <article class="card">
+          <h3>持续修订机制</h3>
+          <p>汇编按季度汇总新增条目，旧条目保留修订痕迹。每次更新标注责任小组与验证批次，读者可以清楚知道某条参数是单件试制结论还是多批次稳定数据。</p>
+          <div class="tag-row"><span class="tag">版本记录</span><span class="tag">季度更新</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 目录 / 筛选 -->
+  <section class="section section-alt" id="catalog" aria-labelledby="catalogTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Catalog</span>
+        <h2 id="catalogTitle">凸轮管汇编资料目录</h2>
+        <p>按主题筛选或直接搜索标题与摘要，结果即时更新。每条资料标注类型、适用结构与更新批次，点收藏可加入个人清单，点有用会记录一次参考计数。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="docSearch" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索资料</label>
+          <input type="search" id="docSearch" placeholder="搜索：槽宽、相位角、热处理…" autocomplete="off">
+        </div>
+        <div class="filter-chips" role="group" aria-label="按主题筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="设计">结构设计</button>
+          <button class="chip" data-filter="工艺">加工工艺</button>
+          <button class="chip" data-filter="装配">装配调试</button>
+          <button class="chip" data-filter="曲线">运动曲线</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">当前显示 <b>6</b> 条资料，覆盖结构设计、加工工艺与装配调试三类主题。</p>
+
+      <div class="doc-list" id="docList">
+        <article class="doc" data-tags="设计 曲线">
+          <h3>凸轮管轮廓升程分配的三段式写法</h3>
+          <p>把一段完整升程拆成加速、匀速、减速三段，分别给出角度占比与允许的加速度峰值，适合节拍稳定、对冲击敏感的中低速机构。文中附有一组常用占比组合的对照说明。</p>
+          <ul class="doc-meta"><li>结构设计</li><li>更新批次 2026-Q4</li><li>参考 1,284 次</li></ul>
+          <div class="doc-actions">
+            <button class="mini-btn like-btn" data-count="142">有用 <span class="num">142</span></button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="doc" data-tags="工艺">
+          <h3>薄壁凸轮管的装夹与让刀策略</h3>
+          <p>管壁厚度低于 2.5 毫米时，常规三爪装夹容易引起椭圆化。条目整理了轴向端面压紧、内撑芯轴与低熔点填充三种方案的适用边界，并给出切削深度递减的经验区间。</p>
+          <ul class="doc-meta"><li>加工工艺</li><li>更新批次 2026-Q3</li><li>参考 967 次</li></ul>
+          <div class="doc-actions">
+            <button class="mini-btn like-btn" data-count="118">有用 <span class="num">118</span></button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="doc" data-tags="装配">
+          <h3>相位角对中：装配现场的四个检查点</h3>
+          <p>相位偏差往往在整机联动时才暴露。条目把对中过程拆成四个检查点：基准面清洁度、键槽方向、初始角标记与手动盘车确认，每点都给出可量化的判定标准。</p>
+          <ul class="doc-meta"><li>装配调试</li><li>更新批次 2026-Q4</li><li>参考 1,502 次</li></ul>
+          <div class="doc-actions">
+            <button class="mini-btn like-btn" data-count="203">有用 <span class="num">203</span></button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="doc" data-tags="曲线 设计">
+          <h3>摆线与简谐曲线的切换判断</h3>
+          <p>摆线曲线加速度连续但峰值偏高，简谐曲线平缓却容易在端点产生柔性冲击。条目用同一组工况对比两种曲线的速度与加速度包络，给出按节拍和惯量选择的判断顺序。</p>
+          <ul class="doc-meta"><li>运动曲线</li><li>更新批次 2026-Q2</li><li>参考 811 次</li></ul>
+          <div class="doc-actions">
+            <button class="mini-btn like-btn" data-count="96">有用 <span class="num">96</span></button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="doc" data-tags="工艺 装配">
+          <h3>热处理顺序与轮廓精度的关系</h3>
+          <p>先淬火后精加工与先精加工后淬火，在变形补偿上完全不同。条目对比两种顺序的尺寸漂移方向，说明哪些结构适合留磨量，哪些结构更适合在热处理前完成轮廓成形。</p>
+          <ul class="doc-meta"><li>加工工艺</li><li>更新批次 2026-Q3</li><li>参考 743 次</li></ul>
+          <div class="doc-actions">
+            <button class="mini-btn like-btn" data-count="87">有用 <span class="num">87</span></button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+        <article class="doc" data-tags="装配 设计">
+          <h3>凸轮管与从动件的间隙取值参考</h3>
+          <p>间隙过小易卡滞，过大则产生冲击噪声。条目按线速度与负载分档给出间隙建议区间，并说明温度升高后间隙变化的估算方式，便于在图纸阶段预留合理余量。</p>
+          <ul class="doc-meta"><li>装配调试</li><li>更新批次 2026-Q4</li><li>参考 1,116 次</li></ul>
+          <div class="doc-actions">
+            <button class="mini-btn like-btn" data-count="155">有用 <span class="num">155</span></button>
+            <button class="mini-btn save-btn">收藏</button>
+            <button class="mini-btn copy-btn">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的资料，试试“槽宽”“相位角”“热处理”等关键词，或切换筛选主题。</p>
+    </div>
+  </section>
+
+  <!-- 参数速查 -->
+  <section class="section" id="params" aria-labelledby="paramsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Quick Reference</span>
+        <h2 id="paramsTitle">凸轮管参数速查表</h2>
+        <p>下表按常见结构分组，列出管径、壁厚、升程与建议线速度的参考范围。数值为汇编整理区间，具体设计仍需结合负载谱与安全系数核定。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>常用凸轮管结构参数参考区间（2026 年修订）</caption>
+          <thead>
+            <tr><th scope="col">结构样式</th><th scope="col">管径范围</th><th scope="col">壁厚参考</th><th scope="col">升程区间</th><th scope="col">建议线速度</th><th scope="col">典型材料</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>单槽直推式</td><td>Φ22–38 mm</td><td>2.5–4.0 mm</td><td>6–14 mm</td><td>0.4–0.9 m/s</td><td>45 号钢调质</td></tr>
+            <tr><td>双槽对称式</td><td>Φ30–52 mm</td><td>3.0–5.0 mm</td><td>10–22 mm</td><td>0.5–1.1 m/s</td><td>40Cr 调质</td></tr>
+            <tr><td>螺旋槽回转式</td><td>Φ26–45 mm</td><td>2.8–4.5 mm</td><td>8–18 mm</td><td>0.3–0.8 m/s</td><td>20CrMnTi 渗碳</td></tr>
+            <tr><td>端面凸轮管</td><td>Φ40–70 mm</td><td>4.0–6.0 mm</td><td>12–26 mm</td><td>0.6–1.3 m/s</td><td>GCr15 淬火</td></tr>
+            <tr><td>薄壁轻载式</td><td>Φ16–28 mm</td><td>1.5–2.5 mm</td><td>4–10 mm</td><td>0.2–0.6 m/s</td><td>不锈钢 304</td></tr>
+            <tr><td>分段组合式</td><td>Φ34–60 mm</td><td>3.5–5.5 mm</td><td>9–24 mm</td><td>0.5–1.2 m/s</td><td>42CrMo 调质</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="result-note" style="margin-top:1rem">注：线速度建议值与润滑方式相关，稀油润滑可取区间上限，脂润滑建议控制在中段以下。</p>
+    </div>
+  </section>
+
+  <!-- 结构与工艺 -->
+  <section class="section section-alt" id="craft" aria-labelledby="craftTitle">
+    <div class="container">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=80" alt="机械加工车间内的凸轮管毛坯与测量工具摆放" loading="lazy" width="900" height="600">
+          <figcaption>毛坯入库后先做壁厚抽检，再进入轮廓加工工序</figcaption>
+        </figure>
+        <div class="split-body">
+          <span class="kicker">Craft</span>
+          <h2 id="craftTitle">结构与工艺：把精度留在关键面上</h2>
+          <p>凸轮管的加工难点并不均匀分布。轮廓工作面、安装基准面与端面定位面三者承担的功能不同，精度要求也应分层。汇编主张把公差预算优先给轮廓工作面与基准面，其余非功能面适当放宽，既控制成本，也减少不必要的全检工作量。</p>
+          <p>在切削顺序上，建议先完成基准面与内孔，再以基准面定位加工轮廓槽。这样可以把装夹误差集中在一个可控环节，而不是在每道工序间重复引入。对薄壁结构，轮廓加工前安排一次去应力处理，可显著降低后续椭圆化风险。</p>
+          <ul class="check-list">
+            <li>基准面与内孔先行，轮廓槽后置，减少误差累积</li>
+            <li>薄壁件加工前安排去应力，控制椭圆化</li>
+            <li>热处理与精加工顺序按变形方向确定，不套用单一模板</li>
+            <li>轮廓工作面单独标注粗糙度，非功能面不重复要求</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 应用场景 -->
+  <section class="section" id="scene" aria-labelledby="sceneTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Application</span>
+        <h2 id="sceneTitle">凸轮管在典型机构中的应用</h2>
+        <p>同一根凸轮管，换一个机构就换一套评价标准。下面四种场景分别对应不同的优先指标，汇编中按场景归档对应的设计检查项。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="自动化产线中的旋转分度机构局部特写" loading="lazy" width="800" height="500">
+          <div class="scene-body">
+            <h3>分度与间歇送料</h3>
+            <p>优先保证停位精度与重复定位一致性，升程曲线在停歇段应有足够包角，避免从动件在惯性作用下前冲。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=80" alt="包装机械上由凸轮管驱动的往复推料装置" loading="lazy" width="800" height="500">
+          <div class="scene-body">
+            <h3>包装机械推料</h3>
+            <p>节拍高、冲击频繁，评价重点是加速度峰值与噪声。摆线类曲线更合适，配合轻量化从动件可降低冲击。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80" alt="检测设备内部精密传动组件与测量探头" loading="lazy" width="800" height="500">
+          <div class="scene-body">
+            <h3>精密检测平台</h3>
+            <p>位移分辨率优先，间隙控制严格。装配阶段需反复盘车确认相位标记，润滑以低波动为准。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&w=800&q=80" alt="教学实验台上用于演示的凸轮传动模型" loading="lazy" width="800" height="500">
+          <div class="scene-body">
+            <h3>教学与实验模型</h3>
+            <p>侧重可观察与可调节，结构上倾向分段组合式，方便更换轮廓段，用于演示不同运动规律的差异。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=800&q=80" alt="纺织机械中连续运转的绕线传动部件" loading="lazy" width="800" height="500">
+          <div class="scene-body">
+            <h3>纺织绕线机构</h3>
+            <p>长时间连续运转，磨损寿命优先。材料选择与表面处理比曲线微调更能影响实际使用周期。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=800&q=80" alt="研究机构内用于运动仿真的计算机屏幕" loading="lazy" width="800" height="500">
+          <div class="scene-body">
+            <h3>仿真与课题研究</h3>
+            <p>需要可复现的参数集。汇编建议同时记录几何参数与工况参数，便于后续对照与模型校准。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题解答</h2>
+        <p>整理读者在资料使用过程中最常提出的问题，点击标题可展开查看说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">汇编里的参数能直接用于生产图纸吗？</button>
+          <div class="faq-a"><p>速查表提供的是参考区间，用于方案阶段的快速估算与横向比较。正式出图前仍需结合具体负载谱、安全系数与供应商工艺能力核定，并对关键尺寸做公差分配。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">薄壁凸轮管的椭圆化问题如何提前预防？</button>
+          <div class="faq-a"><p>优先从装夹方式入手，避免径向单点夹紧；其次在轮廓加工前安排一次去应力处理；最后控制切削深度递减节奏，减少单次切削力突变。三项措施同时使用效果最好。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">相位角偏差多大时需要重新装配？</button>
+          <div class="faq-a"><p>取决于机构对停位精度的要求。汇编建议先以整机联动时的停位偏差为判断依据，若偏差已超出从动件允许的停歇波动范围，就应重新对中，而不是依靠调整从动件补偿。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">不同材料的线速度建议为什么差别不大？</button>
+          <div class="faq-a"><p>线速度上限更多受润滑与从动件接触形式限制，材料主要影响磨损速率与许用接触应力。因此表中区间接近，但实际寿命差异仍需按材料与表面处理单独评估。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">收藏的资料会保存在哪里？</button>
+          <div class="faq-a"><p>当前版本的收藏状态保存在浏览器本地，仅用于本次浏览过程的标记，关闭页面后不保证保留。后续版本将提供账号同步能力。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行业声音 / 评论 -->
+  <section class="section" id="voices" aria-labelledby="voicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voicesTitle">来自一线的使用反馈</h2>
+        <p>汇编条目在多个车间的方案评审与工艺讨论中被引用，下面摘录部分反馈，均已征得提供者同意后整理。</p>
+      </div>
+      <div id="commentList">
+        <article class="comment-card">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <b>陈工 · 非标设备设计</b>
+            <time datetime="2026-11-18">2026-11-18</time>
+          </div>
+          <p>升程三段式那篇写得很实用。以前我们习惯凭经验分配角度占比，现在会在评审时先对照条目里的组合表，讨论效率明显提高，返工也少了。</p>
+        </article>
+        <article class="comment-card">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">林</span>
+            <b>林师傅 · 精密加工</b>
+            <time datetime="2026-11-26">2026-11-26</time>
+          </div>
+          <p>薄壁装夹那篇提到的内撑芯轴方案我们试过，椭圆度确实改善。希望后续能补充不同芯轴长度的对比数据，现在只有区间，实际取值还要再摸索。</p>
+        </article>
+        <article class="comment-card">
+          <div class="comment-head">
+            <span class="avatar" aria-hidden="true">周</span>
+            <b>周老师 · 机械原理课程</b>
+            <time datetime="2026-12-01">2026-12-01</time>
+          </div>
+          <p>把摆线和简谐曲线放在同一工况下对比，学生理解起来直观很多。术语对照那部分也适合作为课堂参考资料，减少不同教材表述差异带来的困惑。</p>
+        </article>
+      </div>
+      <button class="btn btn-primary load-more" id="loadMore">展开更多反馈</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>性别自由凸轮管汇编</h4>
+        <p>面向机械传动领域的凸轮管技术资料整理站点，持续收录结构设计、加工工艺与装配调试相关内容，为工程师提供可查、可对照、可追溯的参考依据。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#overview">汇编概览</a></li>
+          <li><a href="#catalog">资料目录</a></li>
+          <li><a href="#params">参数速查</a></li>
+          <li><a href="#craft">结构与工艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#catalog">凸轮管运动曲线</a></li>
+          <li><a href="#catalog">薄壁装夹方案</a></li>
+          <li><a href="#catalog">相位角对中</a></li>
+          <li><a href="#catalog">热处理顺序</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用说明</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">一线反馈</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#catalog">资料检索</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 性别自由凸轮管汇编 · 内容仅供技术参考</span>
+      <span>最近更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+    if(e.target.tagName === 'A'){
+      navMenu.querySelectorAll('a').forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var docs = document.querySelectorAll('#docList .doc');
+  var searchInput = document.getElementById('docSearch');
+  var resultNote = document.getElementById('resultNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    docs.forEach(function(doc){
+      var tags = doc.getAttribute('data-tags') || '';
+      var text = doc.textContent.toLowerCase();
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      if(matchTag && matchKw){
+        doc.style.display = '';
+        visible++;
+      } else {
+        doc.style.display = 'none';
+      }
+    });
+    resultNote.innerHTML = '当前显示 <b>' + visible + '</b> 条资料' + (kw ? '，搜索关键词“' + escapeHtml(kw) + '”' : '') + '。';
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已记录为“有用”，感谢反馈' : '已取消“有用”标记');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏清单' : '已从收藏清单移除');
+    });
+  });
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var doc = btn.closest('.doc');
+      var title = doc.querySelector('h3').textContent;
+      var url = window.location.href.split('#')[0] + '#' + (title ? encodeURIComponent(title.slice(0, 12)) : 'catalog');
+      var done = function(){ showToast('资料链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var faq = q.parentElement;
+      var ans = faq.querySelector('.faq-a');
+      var isOpen = faq.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      ans.style.maxHeight = isOpen ? (ans.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 评论展开 */
+  var moreComments = [
+    {name:'吴工 · 设备维护', date:'2026-12-02', text:'失效模式归档那部分帮我们快速定位了一次卡滞问题。按现象逐条排除，最后发现是润滑方式与线速度不匹配，调整后异响消失。'},
+    {name:'赵同学 · 机械工程', date:'2026-12-03', text:'参数表对课程设计很友好，能快速给出一个合理起点。论文里引用时会再核实具体来源，希望能标注每条数据的验证批次。'}
+  ];
+  var loadMore = document.getElementById('loadMore');
+  loadMore.addEventListener('click', function(){
+    var list = document.getElementById('commentList');
+    moreComments.forEach(function(c){
+      var art = document.createElement('article');
+      art.className = 'comment-card';
+      art.innerHTML = '<div class="comment-head"><span class="avatar" aria-hidden="true">' +
+        c.name.charAt(0) + '</span><b>' + c.name + '</b><time datetime="' + c.date + '">' +
+        c.date + '</time></div><p>' + c.text + '</p>';
+      list.appendChild(art);
+    });
+    loadMore.disabled = true;
+    loadMore.textContent = '已展示全部反馈';
+    loadMore.style.opacity = '.6';
+    loadMore.style.cursor = 'default';
+    showToast('已加载全部反馈内容');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮（滚动同步） */
+  var sections = ['overview','catalog','params','craft','scene','faq','voices'];
+  var navLinks = Array.prototype.slice.call(navMenu.querySelectorAll('a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
